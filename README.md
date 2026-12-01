@@ -6,7 +6,7 @@
 PhishGuard is a research-oriented framework for identifying coordinated phishing campaigns using multimodal evidence, temporal analysis, explainable outputs, and reliability-aware scoring.
 
 ## Development team
-- Backend and ML: Adnan Choughle
+- Backend and ML: Adnan Chougle
 - Frontend: Gaurav Terekar
 
 ## Repository workflow

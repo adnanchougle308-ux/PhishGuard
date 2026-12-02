@@ -1,0 +1,2 @@
+model,accuracy,phishing_precision,phishing_recall,phishing_f1,roc_auc,pr_auc,false_positive_rate,true_negatives,false_positives,false_negatives,true_positives,training_seconds
+URL Character N-gram SGD Baseline,0.992193654658741,1.0,0.9781168440072274,0.9889373794783315,0.9966659197724554,0.9969120285764251,0.0,26946,0,327,14616,1.7126727104187012

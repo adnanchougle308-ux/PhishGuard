@@ -1,0 +1,23 @@
+
+# Python environment and cache
+.venv/
+__pycache__/
+*.py[cod]
+
+# Research datasets (keep local, don't push)
+data/raw/
+data/processed/
+
+# Trained model binaries
+models/*.joblib
+models/*.pkl
+models/*.pickle
+
+# Local environment and secrets
+.env
+.env.*
+!.env.example
+
+# Temporary files
+*.log
+.ipynb_checkpoints/

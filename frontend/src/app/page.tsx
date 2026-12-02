@@ -1,4 +1,4 @@
-import Scanner from "./scanner";
+import Scanner from "@/components/Scanner";
 
 const verdicts = [
   {

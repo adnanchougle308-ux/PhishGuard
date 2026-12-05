@@ -1,0 +1,2 @@
+dataset,evaluation,candidate_rows,candidate_domains,legitimate_support,phishing_support,accuracy,phishing_precision,phishing_recall,phishing_f1,roc_auc,average_precision,tn,fp,fn,tp
+LegitPhish,domain-disjoint supplementary stress test,62757,1570,275,62482,0.9956658221393629,0.996773884434791,0.998879677347076,0.9978256698855279,0.9814966346671478,0.9997778415243685,73,202,70,62412

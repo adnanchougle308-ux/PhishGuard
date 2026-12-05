@@ -1,0 +1,2 @@
+model,accuracy,phishing_precision,phishing_recall,phishing_f1,roc_auc,pr_auc,brier_score,log_loss,true_negatives,false_positives,false_negatives,true_positives,base_training_seconds
+URL Character N-gram SGD Baseline - Sigmoid Calibrated,0.9948196423882165,0.9998642226748133,0.9856119922371679,0.992686954470394,0.9966936855411658,0.9969284798244311,0.004698067910141484,0.026187166542824037,26944,2,215,14728,1.1511304378509521

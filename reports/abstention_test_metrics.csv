@@ -1,0 +1,2 @@
+lower_threshold,upper_threshold,test_rows,accepted_rows,abstained_rows,coverage,abstention_rate,accepted_accuracy,accepted_error_rate,accepted_precision,accepted_recall,accepted_f1
+0.1,0.9,41889,41550,339,0.9919071832700709,0.00809281672992912,0.9964861612515042,0.0035138387484957567,1.0,0.9901364680448588,0.9950437911602961

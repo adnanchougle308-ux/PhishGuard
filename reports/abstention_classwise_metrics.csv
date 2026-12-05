@@ -1,0 +1,3 @@
+class_id,class_name,accepted_count,accepted_class_accuracy
+0,legitimate,26748,1.0
+1,phishing,14802,0.9901364680448588

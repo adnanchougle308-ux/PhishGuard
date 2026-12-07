@@ -1,0 +1,68 @@
+{
+    "dataset": "PhishVN Gold + Silver",
+    "split": "validation",
+    "calibration": "sigmoid",
+    "test_set_used": false,
+    "policies": [
+        {
+            "safe_threshold": 0.1,
+            "phishing_threshold": 0.9,
+            "total_validation": 1585,
+            "decided_count": 510,
+            "abstained_count": 1075,
+            "coverage": 0.3217665615141956,
+            "abstention_rate": 0.6782334384858044,
+            "selective_accuracy": 0.9921568627450981,
+            "phishing_precision": 0.4,
+            "phishing_recall_on_decided": 0.6666666666666666,
+            "phishing_f1_on_decided": 0.5,
+            "benign_coverage": 0.324791800128123,
+            "phishing_coverage": 0.125
+        },
+        {
+            "safe_threshold": 0.2,
+            "phishing_threshold": 0.8,
+            "total_validation": 1585,
+            "decided_count": 1238,
+            "abstained_count": 347,
+            "coverage": 0.7810725552050474,
+            "abstention_rate": 0.21892744479495269,
+            "selective_accuracy": 0.9911147011308562,
+            "phishing_precision": 0.2857142857142857,
+            "phishing_recall_on_decided": 0.8,
+            "phishing_f1_on_decided": 0.42105263157894735,
+            "benign_coverage": 0.7898782831518257,
+            "phishing_coverage": 0.20833333333333334
+        },
+        {
+            "safe_threshold": 0.3,
+            "phishing_threshold": 0.7,
+            "total_validation": 1585,
+            "decided_count": 1464,
+            "abstained_count": 121,
+            "coverage": 0.9236593059936908,
+            "abstention_rate": 0.07634069400630915,
+            "selective_accuracy": 0.9842896174863388,
+            "phishing_precision": 0.2,
+            "phishing_recall_on_decided": 0.625,
+            "phishing_f1_on_decided": 0.30303030303030304,
+            "benign_coverage": 0.9327354260089686,
+            "phishing_coverage": 0.3333333333333333
+        },
+        {
+            "safe_threshold": 0.4,
+            "phishing_threshold": 0.6,
+            "total_validation": 1585,
+            "decided_count": 1529,
+            "abstained_count": 56,
+            "coverage": 0.9646687697160883,
+            "abstention_rate": 0.03533123028391167,
+            "selective_accuracy": 0.972531066056246,
+            "phishing_precision": 0.23255813953488372,
+            "phishing_recall_on_decided": 0.5263157894736842,
+            "phishing_f1_on_decided": 0.3225806451612903,
+            "benign_coverage": 0.9673286354900704,
+            "phishing_coverage": 0.7916666666666666
+        }
+    ]
+}

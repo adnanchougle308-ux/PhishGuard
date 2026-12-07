@@ -1,0 +1,37 @@
+{
+    "project": "PhishGuard-ML",
+    "experiment": "PhishVN Gold+Silver URL baseline",
+    "created_at": "2026-12-06T18:32:51",
+    "artifacts": [
+        {
+            "path": "models/phishvn_logistic_sigmoid_calibrated.joblib",
+            "size_bytes": 8845,
+            "sha256": "20549dd63401cf750321b839572ee4c249340eeae38d1da89383580e9a5773ba"
+        },
+        {
+            "path": "reports/phishvn_final_test_metrics.json",
+            "size_bytes": 1110,
+            "sha256": "69072e0ca5784e2f2d22d3e59b9f7628d03c532b0bc4e6ba072fb1a75401b976"
+        },
+        {
+            "path": "reports/phishvn_final_test_predictions.csv",
+            "size_bytes": 703339,
+            "sha256": "a84e390d1958daf2c376d0d4a00853f87a557a79efaad46de546245eb6ab9815"
+        },
+        {
+            "path": "reports/phishvn_final_test_report.txt",
+            "size_bytes": 1504,
+            "sha256": "5fedf3b624cb57e6e161fffdacfa05b3ee7106f26fcb8ab2bdeaa8ef9fc3a3f1"
+        },
+        {
+            "path": "reports/PHISHVN_FINAL_EXPERIMENT_SUMMARY.md",
+            "size_bytes": 3049,
+            "sha256": "3db6d8dd2e49ea2f538edd4aaae9ebbd91b6364e71115588d5e610bcbecf360b"
+        },
+        {
+            "path": "src/phishvn_final_test_evaluation.py",
+            "size_bytes": 6894,
+            "sha256": "40524ce544edb00e933cd74c6dd31736e4b33c7391087d277ab1025f6e44811f"
+        }
+    ]
+}

@@ -1,0 +1,1586 @@
+url,label,phishing_probability,safe_0.10_phishing_0.90,safe_0.20_phishing_0.80,safe_0.30_phishing_0.70,safe_0.40_phishing_0.60
+http://app.venicecp.vip,1,0.5497134701763144,Cannot determine,Cannot determine,Cannot determine,Cannot determine
+http://m.kone365.com,1,0.8754727812309661,Cannot determine,Phishing,Phishing,Phishing
+http://m.one018.com,1,0.8693277467736563,Cannot determine,Phishing,Phishing,Phishing
+http://76996.co,1,0.3439860640590302,Cannot determine,Cannot determine,Cannot determine,Safe
+http://song-hung.com,1,0.2389230300933198,Cannot determine,Cannot determine,Safe,Safe
+http://thao88.com,1,0.3480906391583299,Cannot determine,Cannot determine,Cannot determine,Safe
+http://79wing.com,1,0.38478862637441397,Cannot determine,Cannot determine,Cannot determine,Safe
+http://hdbankfinance.shop,1,0.3432052132655006,Cannot determine,Cannot determine,Cannot determine,Safe
+http://www.470412.com,1,0.9639576833660591,Phishing,Phishing,Phishing,Phishing
+http://470420.com,1,0.6961849067679516,Cannot determine,Cannot determine,Cannot determine,Phishing
+http://sun1.pro,1,0.265936882993377,Cannot determine,Cannot determine,Safe,Safe
+http://my.exnesstrade.pro,1,0.6056444512200463,Cannot determine,Cannot determine,Cannot determine,Phishing
+http://one.exness-track.com,1,0.6230301459792255,Cannot determine,Cannot determine,Cannot determine,Phishing
+http://social-trading.exness.help,1,0.6120165263751511,Cannot determine,Cannot determine,Cannot determine,Phishing
+http://tk668.com,1,0.424948546426511,Cannot determine,Cannot determine,Cannot determine,Cannot determine
+http://link123b.com,1,0.5418811574206333,Cannot determine,Cannot determine,Cannot determine,Cannot determine
+http://sodo66cn.com,1,0.35706464560328893,Cannot determine,Cannot determine,Cannot determine,Safe
+http://manclub88.com,1,0.398059211757897,Cannot determine,Cannot determine,Cannot determine,Safe
+http://hosoviet22.com,1,0.41107670716813827,Cannot determine,Cannot determine,Cannot determine,Cannot determine
+http://vps8449vn.com,1,0.6514061581478124,Cannot determine,Cannot determine,Cannot determine,Phishing
+http://nhancode.online/ae2r8,1,0.932806729179365,Phishing,Phishing,Phishing,Phishing
+http://trummomo.me,1,0.08530323678862077,Safe,Safe,Safe,Safe
+http://9944789.com,1,0.7965351480437683,Cannot determine,Cannot determine,Phishing,Phishing
+http://sm511.com,1,0.40417560813170045,Cannot determine,Cannot determine,Cannot determine,Cannot determine
+http://tinnhiemmang.vn,0,0.09440422360253865,Safe,Safe,Safe,Safe
+http://trolyluat247.vn,0,0.40850964514625837,Cannot determine,Cannot determine,Cannot determine,Cannot determine
+http://mail.most.gov.vn,0,0.020479011479834348,Safe,Safe,Safe,Safe
+http://congdoandienbien.org.vn,0,0.0033169118923042783,Safe,Safe,Safe,Safe
+http://baotangdanang.vn,0,0.08508496852505905,Safe,Safe,Safe,Safe
+http://consosukien.vn,0,0.09909270150848142,Safe,Safe,Safe,Safe
+http://benennp.com.vn,0,0.004013644453051276,Safe,Safe,Safe,Safe
+http://cucthongkelangson.gov.vn,0,0.0036423799666509753,Safe,Safe,Safe,Safe
+http://pgdkienluong.gov.vn,0,0.0037475890468422965,Safe,Safe,Safe,Safe
+http://mail.vietnam.travel,0,0.8709114154677597,Cannot determine,Phishing,Phishing,Phishing
+http://vietnam.travel,0,0.6464972681634679,Cannot determine,Cannot determine,Cannot determine,Phishing
+http://benhviendongda.vn,0,0.0961912264778955,Safe,Safe,Safe,Safe
+http://vietnamcuba.vn,0,0.10636460070074848,Cannot determine,Safe,Safe,Safe
+http://dansohanoi.gov.vn,0,0.0036205562102299984,Safe,Safe,Safe,Safe
+http://benhviennamthanglong.vn,0,0.09362298742401488,Safe,Safe,Safe,Safe
+http://trungtamytebadinh.com,0,0.20782162250326067,Cannot determine,Cannot determine,Safe,Safe
+http://vwu.vn,0,0.11647574569463219,Cannot determine,Safe,Safe,Safe
+http://benhvienmathanoi.gov.vn,0,0.0034273292270707895,Safe,Safe,Safe,Safe
+http://vietnamworks.com,0,0.21347320467736264,Cannot determine,Cannot determine,Safe,Safe
+http://tuyengiaokhanhhoa.vn,0,0.10037150725573736,Cannot determine,Safe,Safe,Safe
+http://laodong.vn,0,0.10152204189945296,Cannot determine,Safe,Safe,Safe
+http://baochinhphu.vn,0,0.10432334024669453,Cannot determine,Safe,Safe,Safe
+http://tapchibaohiemxahoi.gov.vn,0,0.003811798832623822,Safe,Safe,Safe,Safe
+http://thcs-thainguyen-khanhhoa.edu.vn,0,0.004237450620982487,Safe,Safe,Safe,Safe
+http://bidoupnuiba.gov.vn,0,0.0038244920412988273,Safe,Safe,Safe,Safe
+http://congan.sonla.gov.vn,0,0.013495113773360297,Safe,Safe,Safe,Safe
+http://quatest2.gov.vn,0,0.008209354603156872,Safe,Safe,Safe,Safe
+http://tieuchuan.vsqi.gov.vn,0,0.013298873769450473,Safe,Safe,Safe,Safe
+http://vnpi.vn,0,0.09800933229179054,Safe,Safe,Safe,Safe
+http://visti.gov.vn,0,0.004830443130235968,Safe,Safe,Safe,Safe
+http://laichau.gov.vn,0,0.004913137656245643,Safe,Safe,Safe,Safe
+http://vpubnd.laichau.gov.vn,0,0.01638169532241082,Safe,Safe,Safe,Safe
+http://sct.laichau.gov.vn,0,0.02175829841498082,Safe,Safe,Safe,Safe
+http://sonnptnt.laichau.gov.vn,0,0.01326126776573689,Safe,Safe,Safe,Safe
+http://nongthonmoi.laichau.gov.vn,0,0.009575125577976818,Safe,Safe,Safe,Safe
+http://bdt.laichau.gov.vn,0,0.022765639600581724,Safe,Safe,Safe,Safe
+http://thanhtra.laichau.gov.vn,0,0.012631034586915647,Safe,Safe,Safe,Safe
+http://sgtvt.laichau.gov.vn,0,0.0173757456686255,Safe,Safe,Safe,Safe
+http://sokhdt.laichau.gov.vn,0,0.01727680619730781,Safe,Safe,Safe,Safe
+http://sldtbxh.laichau.gov.vn,0,0.01624816041140226,Safe,Safe,Safe,Safe
+http://songoaivu.laichau.gov.vn,0,0.011274088622565855,Safe,Safe,Safe,Safe
+http://sotaichinh.laichau.gov.vn,0,0.010702297051035313,Safe,Safe,Safe,Safe
+http://sonv.laichau.gov.vn,0,0.018426563026141447,Safe,Safe,Safe,Safe
+http://cchc.laichau.gov.vn,0,0.017197553702038196,Safe,Safe,Safe,Safe
+http://sotnmt.laichau.gov.vn,0,0.01662207968838385,Safe,Safe,Safe,Safe
+http://sotp.laichau.gov.vn,0,0.020393858958635415,Safe,Safe,Safe,Safe
+http://pbgdpl.laichau.gov.vn,0,0.01662207968838385,Safe,Safe,Safe,Safe
+http://svhttdl.laichau.gov.vn,0,0.014881267664968204,Safe,Safe,Safe,Safe
+http://dulich.laichau.gov.vn,0,0.015388730085453961,Safe,Safe,Safe,Safe
+http://sxd.laichau.gov.vn,0,0.022765639600581724,Safe,Safe,Safe,Safe
+http://soyte.laichau.gov.vn,0,0.019132829099044565,Safe,Safe,Safe,Safe
+http://muongte.laichau.gov.vn,0,0.015090035263990281,Safe,Safe,Safe,Safe
+http://namnhun.laichau.gov.vn,0,0.013325154849568725,Safe,Safe,Safe,Safe
+http://phongtho.laichau.gov.vn,0,0.01291192102831686,Safe,Safe,Safe,Safe
+http://sinho.laichau.gov.vn,0,0.016943860354289936,Safe,Safe,Safe,Safe
+http://tamduong.laichau.gov.vn,0,0.013556776327598675,Safe,Safe,Safe,Safe
+http://tanuyen.laichau.gov.vn,0,0.014675501360331425,Safe,Safe,Safe,Safe
+http://thanuyen.laichau.gov.vn,0,0.013376806689429024,Safe,Safe,Safe,Safe
+http://hoinongdan.laichau.gov.vn,0,0.010147348882389665,Safe,Safe,Safe,Safe
+http://tinhdoan.laichau.gov.vn,0,0.01291192102831686,Safe,Safe,Safe,Safe
+http://nhnn.laichau.gov.vn,0,0.017197553702038196,Safe,Safe,Safe,Safe
+http://hoiluatgia.laichau.gov.vn,0,0.010273704792080476,Safe,Safe,Safe,Safe
+http://haiduong.edu.vn,0,0.004505519279224178,Safe,Safe,Safe,Safe
+http://ubmttq.gialai.org.vn,0,0.01713523881052956,Safe,Safe,Safe,Safe
+http://vieclamgialai.vn,0,0.09420219734671798,Safe,Safe,Safe,Safe
+http://hctd.gialai.org.vn,0,0.020317527830064287,Safe,Safe,Safe,Safe
+http://benhvien331.vn,0,0.3435004585716018,Cannot determine,Cannot determine,Cannot determine,Safe
+http://thietbidientranle.com,0,0.19077770062443045,Cannot determine,Safe,Safe,Safe
+http://hocvienthammyroyal.edu.vn,0,0.004188943379221787,Safe,Safe,Safe,Safe
+http://hvcsnd.edu.vn,0,0.004741142128315221,Safe,Safe,Safe,Safe
+http://hlhpn.gialai.org.vn,0,0.016730378994248334,Safe,Safe,Safe,Safe
+http://dukccqdn.gialai.org.vn,0,0.014067963686474292,Safe,Safe,Safe,Safe
+http://ldld.gialai.org.vn,0,0.017425609511918527,Safe,Safe,Safe,Safe
+http://tinhdoan.gialai.org.vn,0,0.012524248219502125,Safe,Safe,Safe,Safe
+http://congan.laichau.gov.vn,0,0.014384949427638988,Safe,Safe,Safe,Safe
+http://giongnongnghiepbinhthuan.vn,0,0.08740180454400802,Safe,Safe,Safe,Safe
+http://muinevietnam.vn,0,0.09270218407710196,Safe,Safe,Safe,Safe
+http://1022.vn,0,0.23870212539116134,Cannot determine,Cannot determine,Safe,Safe
+http://huyenuybudang.binhphuoc.vn,0,0.2809658000128458,Cannot determine,Cannot determine,Safe,Safe
+http://huyenuybudop.vn,0,0.10206687119016566,Cannot determine,Safe,Safe,Safe
+http://dulichnuisam.vn,0,0.10903080025465689,Cannot determine,Safe,Safe,Safe
+http://csgt.vn,0,0.12181023279526822,Cannot determine,Safe,Safe,Safe
+http://hvannd.edu.vn,0,0.004288863085231174,Safe,Safe,Safe,Safe
+http://dhkthc.edu.vn,0,0.005099242751902363,Safe,Safe,Safe,Safe
+http://benhvien198.net,0,0.5445282924214224,Cannot determine,Cannot determine,Cannot determine,Cannot determine
+http://cedcnhatrang.net,0,0.17917086668881665,Cannot determine,Safe,Safe,Safe
+http://benhvientrieuson.vn,0,0.09662927004556794,Safe,Safe,Safe,Safe
+http://benhvienphoitinhphutho.com.vn,0,0.0034079482224253165,Safe,Safe,Safe,Safe
+http://hcmtax.gov.vn,0,0.0054844988556790935,Safe,Safe,Safe,Safe
+http://sxdthanhhoa.gov.vn,0,0.003750139864589089,Safe,Safe,Safe,Safe
+http://truong.csdl.moet.gov.vn,0,0.12923814104038264,Cannot determine,Safe,Safe,Safe
+http://pgdannhon.edu.vn,0,0.003968340891080454,Safe,Safe,Safe,Safe
+http://thpt-ntt-binhdinh.edu.vn,0,0.0043558367102209125,Safe,Safe,Safe,Safe
+http://nhatrang-travel.com.vn,0,0.004612091223923663,Safe,Safe,Safe,Safe
+http://benhvienkhanhhoa.org.vn,0,0.003341597782801082,Safe,Safe,Safe,Safe
+http://benhvienungbuoukhanhhoa.vn,0,0.09033158966458565,Safe,Safe,Safe,Safe
+http://bvdktinhthanhhoa.com.vn,0,0.003569726570324868,Safe,Safe,Safe,Safe
+http://bvnhithanhhoa.com,0,0.17974911983217565,Cannot determine,Safe,Safe,Safe
+http://benhviennoitietthanhhoa.com,0,0.16691359087232507,Cannot determine,Safe,Safe,Safe
+http://benhvienhatrung.vn,0,0.09908527792732191,Safe,Safe,Safe,Safe
+http://benhviendakhoayendinh.vn,0,0.09131017022808131,Safe,Safe,Safe,Safe
+http://gdsr.gov.vn,0,0.005825517657363982,Safe,Safe,Safe,Safe
+http://quangngaitrade.gov.vn,0,0.0036890524284243532,Safe,Safe,Safe,Safe
+http://benhviendakhoalangchanh.vn,0,0.09405791644930593,Safe,Safe,Safe,Safe
+http://moet.gov.vn,0,0.005825517657363982,Safe,Safe,Safe,Safe
+http://csdl.moet.gov.vn,0,0.021585281634687776,Safe,Safe,Safe,Safe
+http://dichvucong.moet.gov.vn,0,0.011467505710509593,Safe,Safe,Safe,Safe
+http://eoffice.moet.gov.vn,0,0.01410065919630945,Safe,Safe,Safe,Safe
+http://hemis.moet.gov.vn,0,0.018109509788842,Safe,Safe,Safe,Safe
+http://dbndthanhhoa.gov.vn,0,0.0033962858434625036,Safe,Safe,Safe,Safe
+http://trungtamytebaoloc.vn,0,0.11100733653750698,Cannot determine,Safe,Safe,Safe
+http://ttytlienchieu.org.vn,0,0.004084828314077012,Safe,Safe,Safe,Safe
+http://bvtamthanbinhdinh.com.vn,0,0.0034187158767800805,Safe,Safe,Safe,Safe
+http://most.gov.vn,0,0.005825517657363982,Safe,Safe,Safe,Safe
+http://pstm.most.gov.vn,0,0.018436649393015606,Safe,Safe,Safe,Safe
+http://qlcb.most.gov.vn,0,0.021585281634687776,Safe,Safe,Safe,Safe
+http://dichvucong.most.gov.vn,0,0.011467505710509593,Safe,Safe,Safe,Safe
+http://motcua.most.gov.vn,0,0.01590414612459828,Safe,Safe,Safe,Safe
+http://bcbkhcn.most.gov.vn,0,0.01521934927678964,Safe,Safe,Safe,Safe
+http://pakn.most.gov.vn,0,0.020479011479834348,Safe,Safe,Safe,Safe
+http://kemducphat.com,0,0.20576039864892962,Cannot determine,Cannot determine,Safe,Safe
+http://cms.giaoducthudo.vn,0,0.4602567349186713,Cannot determine,Cannot determine,Cannot determine,Cannot determine
+http://acquycaocap.vn,0,0.09718394214006154,Safe,Safe,Safe,Safe
+http://motortrip.vn,0,0.10057354194796186,Cannot determine,Safe,Safe,Safe
+http://motogo.vn,0,0.09613718208853639,Safe,Safe,Safe,Safe
+http://otiv.com.vn,0,0.005825517657363982,Safe,Safe,Safe,Safe
+http://ecopharma.com.vn,0,0.004208259902438256,Safe,Safe,Safe,Safe
+http://alipas.com.vn,0,0.0054844988556790935,Safe,Safe,Safe,Safe
+http://angelagold.com.vn,0,0.00398833169281684,Safe,Safe,Safe,Safe
+http://vivita.vn,0,0.08845553289013604,Safe,Safe,Safe,Safe
+http://ascoseco.vn,0,0.09746527014423251,Safe,Safe,Safe,Safe
+http://nhakhoathanhtam.com,0,0.1589140762558618,Cannot determine,Safe,Safe,Safe
+http://suzukikhangthinh.vn,0,0.09897158631333781,Safe,Safe,Safe,Safe
+http://nutrihome.vn,0,0.11343519120789584,Cannot determine,Safe,Safe,Safe
+http://dhdlogistics.com,0,0.1894244706238173,Cannot determine,Safe,Safe,Safe
+http://fivedigital.vn,0,0.10432334024669453,Cannot determine,Safe,Safe,Safe
+http://tenten.vn,0,0.08135658139046191,Safe,Safe,Safe,Safe
+http://z.com,0,0.2553855956247067,Cannot determine,Cannot determine,Safe,Safe
+http://putinofood.vn,0,0.10140233307094776,Cannot determine,Safe,Safe,Safe
+http://moitruonghnp.com.vn,0,0.003936814922681309,Safe,Safe,Safe,Safe
+http://triet.vn,0,0.10734069755921892,Cannot determine,Safe,Safe,Safe
+http://scandihome.vn,0,0.11564525052691149,Cannot determine,Safe,Safe,Safe
+http://intemchonghanggia.com,0,0.17564099498550131,Cannot determine,Safe,Safe,Safe
+http://thietbiytegialinh.com,0,0.18931833371312692,Cannot determine,Safe,Safe,Safe
+http://phukiensongtoan.com,0,0.20406689727256178,Cannot determine,Cannot determine,Safe,Safe
+http://topwine.com.vn,0,0.004913137656245643,Safe,Safe,Safe,Safe
+http://dulichdalat.pro,0,0.20104319284906955,Cannot determine,Cannot determine,Safe,Safe
+http://ttgdtxhnbaclieu.edu.vn,0,0.004090624367857321,Safe,Safe,Safe,Safe
+http://rongvietoto.vn,0,0.09411206603656834,Safe,Safe,Safe,Safe
+http://lideehaus.com,0,0.21162591317748614,Cannot determine,Cannot determine,Safe,Safe
+http://clickweb.vn,0,0.11125465627765052,Cannot determine,Safe,Safe,Safe
+http://dichvuchuyenphatnhanhquoctegiare.com,0,0.20181638951636774,Cannot determine,Cannot determine,Safe,Safe
+http://hoachatsapa.vn,0,0.09596321912048422,Safe,Safe,Safe,Safe
+http://adelacruises.com,0,0.19717691383883315,Cannot determine,Safe,Safe,Safe
+http://duoctinphong.com,0,0.1942200530380039,Cannot determine,Safe,Safe,Safe
+http://nhathuocminhtrang.com,0,0.18128895286366734,Cannot determine,Safe,Safe,Safe
+http://laocaitourism.vn,0,0.11156801777272148,Cannot determine,Safe,Safe,Safe
+http://sanakybinhduong.vn,0,0.10740350176375678,Cannot determine,Safe,Safe,Safe
+http://darlingbinhduong.com,0,0.19736104512780236,Cannot determine,Safe,Safe,Safe
+http://bongdasky.com,0,0.21162591317748614,Cannot determine,Cannot determine,Safe,Safe
+http://molistar.com,0,0.19705057026954384,Cannot determine,Safe,Safe,Safe
+http://ibaohiem.vn,0,0.11125465627765052,Cannot determine,Safe,Safe,Safe
+http://tinhuygialai.org.vn,0,0.004010724318141004,Safe,Safe,Safe,Safe
+http://khcnbackan.gov.vn,0,0.0036966500750105513,Safe,Safe,Safe,Safe
+http://ehealth.gov.vn,0,0.0045927509621144615,Safe,Safe,Safe,Safe
+http://vncdc.gov.vn,0,0.004463154668651313,Safe,Safe,Safe,Safe
+http://dav.gov.vn,0,0.0062740033738962865,Safe,Safe,Safe,Safe
+http://dientuphat.com,0,0.2152523157217159,Cannot determine,Cannot determine,Safe,Safe
+http://halink.vn,0,0.10773953190220732,Cannot determine,Safe,Safe,Safe
+http://vietmoz.com,0,0.1923102549011287,Cannot determine,Safe,Safe,Safe
+http://phanmemcotuong.net,0,0.18870237220509864,Cannot determine,Safe,Safe,Safe
+http://aluphuongnam.com,0,0.1894244706238173,Cannot determine,Safe,Safe,Safe
+http://fahatech.com,0,0.1867307672191788,Cannot determine,Safe,Safe,Safe
+http://kasawa.com.vn,0,0.004960994846385858,Safe,Safe,Safe,Safe
+http://cuacuon.com,0,0.16685867595466006,Cannot determine,Safe,Safe,Safe
+http://reviewaz.vn,0,0.10414654648927858,Cannot determine,Safe,Safe,Safe
+http://muaban-batdongsan.com.vn,0,0.004121639834473557,Safe,Safe,Safe,Safe
+http://phugiahome.com,0,0.19661480098530149,Cannot determine,Safe,Safe,Safe
+http://ducthinhphat.com,0,0.1942200530380039,Cannot determine,Safe,Safe,Safe
+http://aedigi.com,0,0.2001194465441564,Cannot determine,Cannot determine,Safe,Safe
+http://aricadecor.com,0,0.17623852595552866,Cannot determine,Safe,Safe,Safe
+http://boninoxdaithanh.vn,0,0.09515825829034831,Safe,Safe,Safe,Safe
+http://huthamcau365.com,0,0.5634036273245121,Cannot determine,Cannot determine,Cannot determine,Cannot determine
+http://phuongnampanel.com,0,0.18870237220509864,Cannot determine,Safe,Safe,Safe
+http://hdradio.vn,0,0.10925289473212459,Cannot determine,Safe,Safe,Safe
+http://tuyengiaobinhphuoc.org.vn,0,0.004071703375938429,Safe,Safe,Safe,Safe
+http://ipc.sonla.gov.vn,0,0.02185928690380179,Safe,Safe,Safe,Safe
+http://khcncongthuong.vn,0,0.09216897996038544,Safe,Safe,Safe,Safe
+http://nhaxuatbancongthuong.com.vn,0,0.0034412341812075594,Safe,Safe,Safe,Safe
+http://nhathuocthanthien.com.vn,0,0.003287845638958488,Safe,Safe,Safe,Safe
+http://dienlanhthinhphat.com.vn,0,0.0036076653706866037,Safe,Safe,Safe,Safe
+http://nhanviec.com,0,0.19705057026954384,Cannot determine,Safe,Safe,Safe
+http://robotchungkhoan.vn,0,0.10418950926916144,Cannot determine,Safe,Safe,Safe
+http://thegioigaycu.com,0,0.19717691383883315,Cannot determine,Safe,Safe,Safe
+http://congtysonha.vn,0,0.10432334024669453,Cannot determine,Safe,Safe,Safe
+http://didongviet.vn,0,0.09795538711606007,Safe,Safe,Safe,Safe
+http://topaz.vn,0,0.11786204840828833,Cannot determine,Safe,Safe,Safe
+http://nguyenvancuqn.edu.vn,0,0.0032628498727592767,Safe,Safe,Safe,Safe
+http://cosobaotrotreemqn.vn,0,0.10085980564459408,Cannot determine,Safe,Safe,Safe
+http://giupbanhocnghe.com,0,0.1982662734331008,Cannot determine,Safe,Safe,Safe
+http://thuvienbrvt.com.vn,0,0.004161480725248894,Safe,Safe,Safe,Safe
+http://quangninhnews.vn,0,0.09833644638684332,Safe,Safe,Safe,Safe
+http://halongtourism.info,0,0.3432052132655006,Cannot determine,Cannot determine,Cannot determine,Safe
+http://theuvitinhanhxuyen.com,0,0.1914924946328909,Cannot determine,Safe,Safe,Safe
+http://translationifk.com,0,0.1982662734331008,Cannot determine,Safe,Safe,Safe
+http://net1s.com,0,0.27963162690297705,Cannot determine,Cannot determine,Safe,Safe
+http://bachhoaxanh.com,0,0.17108908184428528,Cannot determine,Safe,Safe,Safe
+http://dauthau.asia,0,0.2925915589238974,Cannot determine,Cannot determine,Safe,Safe
+http://nukeviet.vn,0,0.09746527014423251,Safe,Safe,Safe,Safe
+http://chongluadao.vn,0,0.10636460070074848,Cannot determine,Safe,Safe,Safe
+http://tinohost.com,0,0.1829562270578294,Cannot determine,Safe,Safe,Safe
+http://cms.kiemsat.vn,0,0.47169581936081156,Cannot determine,Cannot determine,Cannot determine,Cannot determine
+http://kiemsat.vn,0,0.11752339376570742,Cannot determine,Safe,Safe,Safe
+http://115hanoi.lcssoft.com.vn,0,0.09385374250693608,Safe,Safe,Safe,Safe
+http://mocongty.net,0,0.1867307672191788,Cannot determine,Safe,Safe,Safe
+http://baolangson.vn,0,0.09592012983580529,Safe,Safe,Safe,Safe
+http://oms.nafosted.gov.vn/oms_ns,0,0.0031551294693030296,Safe,Safe,Safe,Safe
+http://oms.nafosted.gov.vn/oms_ss,0,0.0031159747616925364,Safe,Safe,Safe,Safe
+http://dichvucong.nafosted.gov.vn,0,0.011243155536938632,Safe,Safe,Safe,Safe
+http://inas.gov.vn,0,0.005825517657363982,Safe,Safe,Safe,Safe
+http://gtvttw4.edu.vn,0,0.007469629743796696,Safe,Safe,Safe,Safe
+http://vms-south.vn,0,0.15179316658588612,Cannot determine,Safe,Safe,Safe
+http://vishipel.com.vn,0,0.004797510438713667,Safe,Safe,Safe,Safe
+http://tiemchungcovid19.gov.vn,0,0.015013140152245164,Safe,Safe,Safe,Safe
+http://nafosted.gov.vn,0,0.004505519279224178,Safe,Safe,Safe,Safe
+http://taquangbuuprize.nafosted.gov.vn,0,0.008264509820432987,Safe,Safe,Safe,Safe
+http://e-services.nafosted.gov.vn,0,0.011796785438492538,Safe,Safe,Safe,Safe
+http://tinhuykhanhhoa.vn,0,0.0946537265102642,Safe,Safe,Safe,Safe
+http://caicachhanhchinh.gov.vn,0,0.0027764616083786205,Safe,Safe,Safe,Safe
+http://dichvucong.laichau.gov.vn,0,0.010485716788234423,Safe,Safe,Safe,Safe
+http://thongtindoingoai.laichau.gov.vn,0,0.006266193294130372,Safe,Safe,Safe,Safe
+http://congbao.sonla.gov.vn,0,0.012829667698750864,Safe,Safe,Safe,Safe
+http://motcua.sonla.gov.vn,0,0.016033963048817098,Safe,Safe,Safe,Safe
+http://dichvucong.sonla.gov.vn,0,0.011071599402294874,Safe,Safe,Safe,Safe
+http://sonla.gov.vn,0,0.0049768274676290575,Safe,Safe,Safe,Safe
+http://bqlkcn.sonla.gov.vn,0,0.016033963048817098,Safe,Safe,Safe,Safe
+http://bandantoc.sonla.gov.vn,0,0.011406199321944158,Safe,Safe,Safe,Safe
+http://thanhtra.sonla.gov.vn,0,0.012485885836903797,Safe,Safe,Safe,Safe
+http://socongthuong.sonla.gov.vn,0,0.008417944392561898,Safe,Safe,Safe,Safe
+http://sogiaoduc.sonla.gov.vn,0,0.011731700764010549,Safe,Safe,Safe,Safe
+http://sokehoachvadautu.sonla.gov.vn,0,0.006966143228301449,Safe,Safe,Safe,Safe
+http://gtvt.sonla.gov.vn,0,0.01724377705426281,Safe,Safe,Safe,Safe
+http://sokhoahoc.sonla.gov.vn,0,0.010969044652373106,Safe,Safe,Safe,Safe
+http://soldtbxh.sonla.gov.vn,0,0.01369987211987977,Safe,Safe,Safe,Safe
+http://songoaivu.sonla.gov.vn,0,0.010588525988243995,Safe,Safe,Safe,Safe
+http://sonoivu.sonla.gov.vn,0,0.012633695029275957,Safe,Safe,Safe,Safe
+http://sonongnghiep.sonla.gov.vn,0,0.008417944392561898,Safe,Safe,Safe,Safe
+http://sotnmt.sonla.gov.vn,0,0.014470598509889592,Safe,Safe,Safe,Safe
+http://sotaichinh.sonla.gov.vn,0,0.010827421636830542,Safe,Safe,Safe,Safe
+http://sotuphap.sonla.gov.vn,0,0.013174943557159596,Safe,Safe,Safe,Safe
+http://sotttt.sonla.gov.vn,0,0.013495113773360297,Safe,Safe,Safe,Safe
+http://vhttdl.sonla.gov.vn,0,0.015356081549869116,Safe,Safe,Safe,Safe
+http://soxaydung.sonla.gov.vn,0,0.011839459865489683,Safe,Safe,Safe,Safe
+http://soyte.sonla.gov.vn,0,0.017024228436082367,Safe,Safe,Safe,Safe
+http://thanhpho.sonla.gov.vn,0,0.01230369436885316,Safe,Safe,Safe,Safe
+http://bacyen.sonla.gov.vn,0,0.016033963048817098,Safe,Safe,Safe,Safe
+http://maison.sonla.gov.vn,0,0.014470598509889592,Safe,Safe,Safe,Safe
+http://mocchau.sonla.gov.vn,0,0.014504262839053964,Safe,Safe,Safe,Safe
+http://muongla.sonla.gov.vn,0,0.01315984783884918,Safe,Safe,Safe,Safe
+http://phuyen.sonla.gov.vn,0,0.01674284341503428,Safe,Safe,Safe,Safe
+http://quynhnhai.sonla.gov.vn,0,0.012177851113172745,Safe,Safe,Safe,Safe
+http://songma.sonla.gov.vn,0,0.013861059845524966,Safe,Safe,Safe,Safe
+http://sopcop.sonla.gov.vn,0,0.014318663648944177,Safe,Safe,Safe,Safe
+http://thuanchau.sonla.gov.vn,0,0.011839459865489683,Safe,Safe,Safe,Safe
+http://vanho.sonla.gov.vn,0,0.015012339029029811,Safe,Safe,Safe,Safe
+http://yenchau.sonla.gov.vn,0,0.015111626439924837,Safe,Safe,Safe,Safe
+http://mail.sonla.gov.vn,0,0.018439018214626634,Safe,Safe,Safe,Safe
+http://lgsp.sonla.gov.vn,0,0.017563137758631137,Safe,Safe,Safe,Safe
+http://congchung.sonla.gov.vn,0,0.010989434024987274,Safe,Safe,Safe,Safe
+http://stttt.laichau.gov.vn,0,0.016943860354289936,Safe,Safe,Safe,Safe
+http://bugbounty.vn,0,0.10057354194796186,Cannot determine,Safe,Safe,Safe
+https://thanhuycantho.vn,0,0.09420219734671798,Safe,Safe,Safe,Safe
+https://noithatgiahan.vn,0,0.09003064135036676,Safe,Safe,Safe,Safe
+https://appnet.edu.vn,0,0.004741142128315221,Safe,Safe,Safe,Safe
+https://naris.vn,0,0.10734069755921892,Cannot determine,Safe,Safe,Safe
+https://nhatnamyvien.com,0,0.1942200530380039,Cannot determine,Safe,Safe,Safe
+https://vinaland.co,0,0.10414654648927858,Cannot determine,Safe,Safe,Safe
+https://vinaaccounting.com.vn,0,0.003338122390609753,Safe,Safe,Safe,Safe
+https://mandalamart.vn,0,0.09113333184924012,Safe,Safe,Safe,Safe
+https://vinaglobal.vn,0,0.09795538711606007,Safe,Safe,Safe,Safe
+http://rosco.com,0,0.1647201501133499,Cannot determine,Safe,Safe,Safe
+http://laptophardware.hu,0,0.10307526850550881,Cannot determine,Safe,Safe,Safe
+http://finanzkompass.tips,0,0.32356412880007196,Cannot determine,Cannot determine,Cannot determine,Safe
+http://keyboardingonline.com,0,0.19915187004271603,Cannot determine,Safe,Safe,Safe
+http://editate.com,0,0.1923102549011287,Cannot determine,Safe,Safe,Safe
+http://22.cn,0,0.1035426410202024,Cannot determine,Safe,Safe,Safe
+http://mym.fans,0,0.3305554697824076,Cannot determine,Cannot determine,Cannot determine,Safe
+http://gamingcards.pt,0,0.11195548640415047,Cannot determine,Safe,Safe,Safe
+http://jaibros.com,0,0.2039512326179718,Cannot determine,Cannot determine,Safe,Safe
+http://traveldaily.cn,0,0.11195548640415047,Cannot determine,Safe,Safe,Safe
+http://apiarydata.net,0,0.17934686906323524,Cannot determine,Safe,Safe,Safe
+http://soundcloud.com,0,0.17623852595552866,Cannot determine,Safe,Safe,Safe
+http://fbsbx.com,0,0.1967111629566445,Cannot determine,Safe,Safe,Safe
+http://media-dealer.de,0,0.10987090273960437,Cannot determine,Safe,Safe,Safe
+http://monm.edu,0,0.1945217828449448,Cannot determine,Safe,Safe,Safe
+http://pipopayment.us,0,0.10981368465067935,Cannot determine,Safe,Safe,Safe
+http://twkan.com,0,0.2115942316704438,Cannot determine,Cannot determine,Safe,Safe
+http://wingie.com,0,0.2001194465441564,Cannot determine,Cannot determine,Safe,Safe
+http://fungalinfectionspore.wiki,0,0.34099569257532664,Cannot determine,Cannot determine,Cannot determine,Safe
+http://europeanaquatics.org,0,0.19736104512780236,Cannot determine,Safe,Safe,Safe
+http://shein.com,0,0.2115942316704438,Cannot determine,Cannot determine,Safe,Safe
+http://universodoscartoes.com,0,0.18793982880112467,Cannot determine,Safe,Safe,Safe
+http://sattamatka.so,0,0.0811267434422815,Safe,Safe,Safe,Safe
+http://ammanaanadentalclinic.com,0,0.15690384797723014,Cannot determine,Safe,Safe,Safe
+http://debian.org,0,0.21349994821262105,Cannot determine,Cannot determine,Safe,Safe
+http://bsky.app,0,0.1945217828449448,Cannot determine,Safe,Safe,Safe
+http://campanedipinzolo.it,0,0.10434594136151594,Cannot determine,Safe,Safe,Safe
+http://255md.com,0,0.40417560813170045,Cannot determine,Cannot determine,Cannot determine,Cannot determine
+http://mashalearning.com,0,0.19858157482170627,Cannot determine,Safe,Safe,Safe
+http://night2day.ru,0,0.18245510801103648,Cannot determine,Safe,Safe,Safe
+http://mploejuiashsatea.com,0,0.19736104512780236,Cannot determine,Safe,Safe,Safe
+http://indymedia.org.uk,0,0.0047329242826601005,Safe,Safe,Safe,Safe
+http://me.com,0,0.2026261462975313,Cannot determine,Cannot determine,Safe,Safe
+http://supercounters.com,0,0.1867430490125437,Cannot determine,Safe,Safe,Safe
+http://playlive.com,0,0.20783979657307758,Cannot determine,Cannot determine,Safe,Safe
+http://kontur.host,0,0.32854665181446785,Cannot determine,Cannot determine,Cannot determine,Safe
+http://bankwest.com.au,0,0.0051085586470199775,Safe,Safe,Safe,Safe
+http://tvinsider.com,0,0.21162591317748614,Cannot determine,Cannot determine,Safe,Safe
+http://lebonquad.com,0,0.21162591317748614,Cannot determine,Cannot determine,Safe,Safe
+http://zudanje.com,0,0.21615810867201599,Cannot determine,Cannot determine,Safe,Safe
+http://fotolia.de,0,0.10925289473212459,Cannot determine,Safe,Safe,Safe
+http://ishaexch9.com,0,0.2973088304306493,Cannot determine,Cannot determine,Safe,Safe
+http://9188porn.com,0,0.618942292954111,Cannot determine,Cannot determine,Cannot determine,Phishing
+http://jiangpingjx.cn,0,0.09411206603656834,Safe,Safe,Safe,Safe
+http://rosenergo.com,0,0.17916362363263358,Cannot determine,Safe,Safe,Safe
+http://aaaconnect.info,0,0.2977966604178119,Cannot determine,Cannot determine,Safe,Safe
+http://cav105.com,0,0.4631080311249658,Cannot determine,Cannot determine,Cannot determine,Cannot determine
+http://eronity.com,0,0.2039512326179718,Cannot determine,Cannot determine,Safe,Safe
+http://difc.ae,0,0.12181023279526822,Cannot determine,Safe,Safe,Safe
+http://ascendertx.com,0,0.20576039864892962,Cannot determine,Cannot determine,Safe,Safe
+http://srvzone.com,0,0.2039512326179718,Cannot determine,Cannot determine,Safe,Safe
+http://elasticbeanstalk.com,0,0.1910316056061385,Cannot determine,Safe,Safe,Safe
+http://octavarium.cfd,0,0.20576039864892962,Cannot determine,Cannot determine,Safe,Safe
+http://lord265jb.sbs,0,0.5356149528248039,Cannot determine,Cannot determine,Cannot determine,Cannot determine
+http://n1n.com.br,0,0.01015359072834818,Safe,Safe,Safe,Safe
+http://ouac.on.ca,0,0.0030303313206512202,Safe,Safe,Safe,Safe
+http://mercury.com,0,0.18122797553447154,Cannot determine,Safe,Safe,Safe
+http://jftechsoft.com,0,0.18781186193415,Cannot determine,Safe,Safe,Safe
+http://propbetport.com,0,0.17108908184428528,Cannot determine,Safe,Safe,Safe
+http://gumgum.com,0,0.1599402109138872,Cannot determine,Safe,Safe,Safe
+http://tadviser.ru,0,0.11125465627765052,Cannot determine,Safe,Safe,Safe
+http://manhastro.net,0,0.191856928839271,Cannot determine,Safe,Safe,Safe
+http://ilink.pl,0,0.09767564598438465,Safe,Safe,Safe,Safe
+http://immich.cloud,0,0.48659352975205533,Cannot determine,Cannot determine,Cannot determine,Cannot determine
+http://mercadopago.com.br,0,0.003750139864589089,Safe,Safe,Safe,Safe
+http://si-ran.com,0,0.3088447082656023,Cannot determine,Cannot determine,Cannot determine,Safe
+http://g.page,0,0.33349350349723395,Cannot determine,Cannot determine,Cannot determine,Safe
+http://forzafootball.com,0,0.17974911983217565,Cannot determine,Safe,Safe,Safe
+http://deezer.com,0,0.1828115475146501,Cannot determine,Safe,Safe,Safe
+http://booking-system.net,0,0.2240948118945093,Cannot determine,Cannot determine,Safe,Safe
+http://policyforum.net,0,0.21871180603099974,Cannot determine,Cannot determine,Safe,Safe
+http://rssjav.com,0,0.2001194465441564,Cannot determine,Cannot determine,Safe,Safe
+http://sapsf.eu,0,0.10734069755921892,Cannot determine,Safe,Safe,Safe
+http://avis.mx,0,0.12181023279526822,Cannot determine,Safe,Safe,Safe
+http://odit.services,0,0.8619395889397873,Cannot determine,Phishing,Phishing,Phishing
+http://yealink.com,0,0.21615810867201599,Cannot determine,Cannot determine,Safe,Safe
+http://pixelcatsend.com,0,0.21347320467736264,Cannot determine,Cannot determine,Safe,Safe
+http://fab.mil.br,0,0.007154986441916869,Safe,Safe,Safe,Safe
+http://tdcommercialbanking.com,0,0.1958408773676861,Cannot determine,Safe,Safe,Safe
+http://ismcdn.jp,0,0.11695236896659289,Cannot determine,Safe,Safe,Safe
+http://parco.jp,0,0.10734069755921892,Cannot determine,Safe,Safe,Safe
+http://rainews.it,0,0.10925289473212459,Cannot determine,Safe,Safe,Safe
+http://inmobi.com,0,0.17540958459511655,Cannot determine,Safe,Safe,Safe
+http://pandora.com,0,0.1923102549011287,Cannot determine,Safe,Safe,Safe
+http://roeyecdn.com,0,0.1867307672191788,Cannot determine,Safe,Safe,Safe
+http://123loger.com,0,0.5252587138083284,Cannot determine,Cannot determine,Cannot determine,Cannot determine
+http://statista.com,0,0.1732708734986362,Cannot determine,Safe,Safe,Safe
+http://unhcr.org,0,0.1967111629566445,Cannot determine,Safe,Safe,Safe
+http://nationalgeographic.com,0,0.1914924946328909,Cannot determine,Safe,Safe,Safe
+http://spermajunkies.com,0,0.2091147967484005,Cannot determine,Cannot determine,Safe,Safe
+http://experiancs.com,0,0.20576039864892962,Cannot determine,Cannot determine,Safe,Safe
+http://starhit.ru,0,0.10152204189945296,Cannot determine,Safe,Safe,Safe
+http://eboblack.com,0,0.1867307672191788,Cannot determine,Safe,Safe,Safe
+http://apnews.com,0,0.21349994821262105,Cannot determine,Cannot determine,Safe,Safe
+http://say.rocks,0,0.5061105768393455,Cannot determine,Cannot determine,Cannot determine,Cannot determine
+http://nanit.com,0,0.1967111629566445,Cannot determine,Safe,Safe,Safe
+http://paradisetele.net,0,0.18193199754355893,Cannot determine,Safe,Safe,Safe
+http://dusit.com,0,0.2115942316704438,Cannot determine,Cannot determine,Safe,Safe
+http://bigsex.me,0,0.10773953190220732,Cannot determine,Safe,Safe,Safe
+http://payapps.com,0,0.17718829161947555,Cannot determine,Safe,Safe,Safe
+http://fruitmail.net,0,0.20154113720160075,Cannot determine,Cannot determine,Safe,Safe
+http://mca.gov.in,0,0.007870743494860393,Safe,Safe,Safe,Safe
+http://autohome.com.cn,0,0.00413239245031153,Safe,Safe,Safe,Safe
+http://altahospitals.com,0,0.1840763725117338,Cannot determine,Safe,Safe,Safe
+http://congress.gov,0,0.1867307672191788,Cannot determine,Safe,Safe,Safe
+http://inkscape.org,0,0.21910361278510523,Cannot determine,Cannot determine,Safe,Safe
+http://milenetwork.co.id,0,0.0022460964692001873,Safe,Safe,Safe,Safe
+http://digitalaudience.link,0,0.31304351744597664,Cannot determine,Cannot determine,Cannot determine,Safe
+http://cirex.ru,0,0.10734069755921892,Cannot determine,Safe,Safe,Safe
+http://r7.com,0,0.2381723583196631,Cannot determine,Cannot determine,Safe,Safe
+http://gogrid.com,0,0.18742593434589908,Cannot determine,Safe,Safe,Safe
+http://sbermegamarket.ru,0,0.09720240471633694,Safe,Safe,Safe,Safe
+http://sl-laajakaista.fi,0,0.10609948964419046,Cannot determine,Safe,Safe,Safe
+http://ign.com,0,0.214926383778708,Cannot determine,Cannot determine,Safe,Safe
+http://114dns.net,0,0.4438093611996252,Cannot determine,Cannot determine,Cannot determine,Cannot determine
+http://skillindia.site,0,0.30607468312490294,Cannot determine,Cannot determine,Cannot determine,Safe
+http://ovicio.com.br,0,0.004288863085231174,Safe,Safe,Safe,Safe
+http://acquia-psi.com,0,0.23754040506810967,Cannot determine,Cannot determine,Safe,Safe
+http://education-world.com,0,0.231413173804171,Cannot determine,Cannot determine,Safe,Safe
+http://solaradvcorp.com,0,0.18656612184555402,Cannot determine,Safe,Safe,Safe
+http://17rog777slot.com,0,0.7853700619919356,Cannot determine,Cannot determine,Phishing,Phishing
+http://op.gg,0,0.1351105854410406,Cannot determine,Safe,Safe,Safe
+http://xhamster.desi,0,0.3411783834922438,Cannot determine,Cannot determine,Cannot determine,Safe
+http://wellcome.org,0,0.1867307672191788,Cannot determine,Safe,Safe,Safe
+http://parkmate.in,0,0.11125465627765052,Cannot determine,Safe,Safe,Safe
+http://chinavalue.net,0,0.19661480098530149,Cannot determine,Safe,Safe,Safe
+http://zonia.co.uk,0,0.003245369793773321,Safe,Safe,Safe,Safe
+http://philall.net,0,0.1880621594913708,Cannot determine,Safe,Safe,Safe
+http://elysium.su,0,0.10152204189945296,Cannot determine,Safe,Safe,Safe
+http://vk.com,0,0.2264504961737074,Cannot determine,Cannot determine,Safe,Safe
+http://knock.app,0,0.1826793290034395,Cannot determine,Safe,Safe,Safe
+http://dmm.com,0,0.1704479339736418,Cannot determine,Safe,Safe,Safe
+http://nvhai75.top,0,0.4064147814579863,Cannot determine,Cannot determine,Cannot determine,Cannot determine
+http://cox.net,0,0.214926383778708,Cannot determine,Cannot determine,Safe,Safe
+http://bulletweb.net,0,0.17040860289535495,Cannot determine,Safe,Safe,Safe
+http://cbslocal.com,0,0.1732708734986362,Cannot determine,Safe,Safe,Safe
+http://manhattan.institute,0,0.8995346896716857,Cannot determine,Phishing,Phishing,Phishing
+http://court.gov.cn,0,0.005386521682900217,Safe,Safe,Safe,Safe
+http://ccamtv.pt,0,0.09919556312149547,Safe,Safe,Safe,Safe
+http://usmint.gov,0,0.21349994821262105,Cannot determine,Cannot determine,Safe,Safe
+http://olegb.ru,0,0.11786204840828833,Cannot determine,Safe,Safe,Safe
+http://ponudadana.hr,0,0.09592012983580529,Safe,Safe,Safe,Safe
+http://ok.ru,0,0.1565588468878847,Cannot determine,Safe,Safe,Safe
+http://chinanetcenter.com,0,0.17708491072373087,Cannot determine,Safe,Safe,Safe
+http://hsasc3999wjdfwj.com,0,0.7383881116681508,Cannot determine,Cannot determine,Phishing,Phishing
+http://zenhabits.net,0,0.191856928839271,Cannot determine,Safe,Safe,Safe
+http://dealer-fx.com,0,0.26318220530619146,Cannot determine,Cannot determine,Safe,Safe
+http://venturebeat.com,0,0.1978440749310799,Cannot determine,Safe,Safe,Safe
+http://collectiezeeland.nl,0,0.09076959965958198,Safe,Safe,Safe,Safe
+http://animeheaven.me,0,0.08653777347057222,Safe,Safe,Safe,Safe
+http://hlthlucky99.com,0,0.4198994614315703,Cannot determine,Cannot determine,Cannot determine,Cannot determine
+http://jahonline.org,0,0.20154113720160075,Cannot determine,Cannot determine,Safe,Safe
+http://diarionorte.com,0,0.18957379899593488,Cannot determine,Safe,Safe,Safe
+http://freesupertips.com,0,0.19121313503489032,Cannot determine,Safe,Safe,Safe
+http://nic.ru,0,0.1321327482479425,Cannot determine,Safe,Safe,Safe
+http://bne.com.br,0,0.007154986441916869,Safe,Safe,Safe,Safe
+http://visionbet460.com,0,0.6008129292777895,Cannot determine,Cannot determine,Cannot determine,Phishing
+http://godrej-newlaunch-bangalore.com,0,0.22033316599890482,Cannot determine,Cannot determine,Safe,Safe
+http://zmote.io,0,0.10734069755921892,Cannot determine,Safe,Safe,Safe
+http://fraunhofer.de,0,0.10354775872912787,Cannot determine,Safe,Safe,Safe
+http://verisigndns.com,0,0.20104319284906955,Cannot determine,Cannot determine,Safe,Safe
+http://belkraj.by,0,0.10925289473212459,Cannot determine,Safe,Safe,Safe
+http://npmjs.org,0,0.2115942316704438,Cannot determine,Cannot determine,Safe,Safe
+http://imenupro.com,0,0.19705057026954384,Cannot determine,Safe,Safe,Safe
+http://fco.gov.uk,0,0.007154986441916869,Safe,Safe,Safe,Safe
+http://pharm-int.co.uk,0,0.004447820536496183,Safe,Safe,Safe,Safe
+http://advancesheet.co.uk,0,0.0020960390366498833,Safe,Safe,Safe,Safe
+http://youthiapa.com,0,0.20154113720160075,Cannot determine,Cannot determine,Safe,Safe
+http://deepl.com,0,0.1967111629566445,Cannot determine,Safe,Safe,Safe
+http://academia.edu,0,0.1732708734986362,Cannot determine,Safe,Safe,Safe
+http://indiafilings.com,0,0.1894244706238173,Cannot determine,Safe,Safe,Safe
+http://regions.ru,0,0.10925289473212459,Cannot determine,Safe,Safe,Safe
+http://infura.io,0,0.10773953190220732,Cannot determine,Safe,Safe,Safe
+http://volcfcdndvs.com,0,0.18159883948535738,Cannot determine,Safe,Safe,Safe
+http://amplitude.com,0,0.21162591317748614,Cannot determine,Cannot determine,Safe,Safe
+http://bildirim.online,0,0.629407111587105,Cannot determine,Cannot determine,Cannot determine,Phishing
+http://csfuqccxi.my,0,0.10442265043807643,Cannot determine,Safe,Safe,Safe
+http://spinsportal.co.uk,0,0.0022460964692001873,Safe,Safe,Safe,Safe
+http://plantaedb.com,0,0.21162591317748614,Cannot determine,Cannot determine,Safe,Safe
+http://pushtdhost.com,0,0.18781186193415,Cannot determine,Safe,Safe,Safe
+http://ixdzs.tw,0,0.11786204840828833,Cannot determine,Safe,Safe,Safe
+http://jitutesla.com,0,0.21162591317748614,Cannot determine,Cannot determine,Safe,Safe
+http://doi.org,0,0.19525660761686855,Cannot determine,Safe,Safe,Safe
+http://soggydoggydoormat.com,0,0.164532183380011,Cannot determine,Safe,Safe,Safe
+http://hyatt.com,0,0.1967111629566445,Cannot determine,Safe,Safe,Safe
+http://laptop.org,0,0.18742593434589908,Cannot determine,Safe,Safe,Safe
+http://mobilevikings.be,0,0.10487334003514483,Cannot determine,Safe,Safe,Safe
+http://gigabyte.com,0,0.20783979657307758,Cannot determine,Cannot determine,Safe,Safe
+http://americanas.com.br,0,0.0039061658251654512,Safe,Safe,Safe,Safe
+http://alicdn.com,0,0.2001194465441564,Cannot determine,Cannot determine,Safe,Safe
+http://ivxs.uk,0,0.12181023279526822,Cannot determine,Safe,Safe,Safe
+http://globalso.com,0,0.1829562270578294,Cannot determine,Safe,Safe,Safe
+http://designrush.com,0,0.2152523157217159,Cannot determine,Cannot determine,Safe,Safe
+http://shalltry.com,0,0.20783979657307758,Cannot determine,Cannot determine,Safe,Safe
+http://ons.org,0,0.19525660761686855,Cannot determine,Safe,Safe,Safe
+http://mountain.com,0,0.1867307672191788,Cannot determine,Safe,Safe,Safe
+http://tv2.no,0,0.13492663127650206,Cannot determine,Safe,Safe,Safe
+http://americanrhetoric.com,0,0.17666156175622286,Cannot determine,Safe,Safe,Safe
+http://ntpjslf8.com,0,0.3140644337222056,Cannot determine,Cannot determine,Cannot determine,Safe
+http://pagesjaunes.fr,0,0.10636460070074848,Cannot determine,Safe,Safe,Safe
+http://online-metrix.net,0,0.20721103270414684,Cannot determine,Cannot determine,Safe,Safe
+http://hpsmart.com,0,0.2039512326179718,Cannot determine,Cannot determine,Safe,Safe
+http://tdnsstic1.cn,0,0.14601023331302873,Cannot determine,Safe,Safe,Safe
+http://photo-frame.com,0,0.23357681993608084,Cannot determine,Cannot determine,Safe,Safe
+http://arxiv.org,0,0.1967111629566445,Cannot determine,Safe,Safe,Safe
+http://jar-download.com,0,0.22518132939705549,Cannot determine,Cannot determine,Safe,Safe
+http://berkeley.edu,0,0.1768731909341764,Cannot determine,Safe,Safe,Safe
+http://xiaomiev.com,0,0.1867307672191788,Cannot determine,Safe,Safe,Safe
+http://romsgames.net,0,0.191856928839271,Cannot determine,Safe,Safe,Safe
+http://basecamp.com,0,0.1867307672191788,Cannot determine,Safe,Safe,Safe
+http://ebilet.pl,0,0.09919556312149547,Safe,Safe,Safe,Safe
+http://lesnumeriques.com,0,0.19121313503489032,Cannot determine,Safe,Safe,Safe
+http://sultada192.live,0,0.7313327451768824,Cannot determine,Cannot determine,Phishing,Phishing
+http://vivaldi.com,0,0.1923102549011287,Cannot determine,Safe,Safe,Safe
+http://artisticsway.com,0,0.1894244706238173,Cannot determine,Safe,Safe,Safe
+http://judjod.com,0,0.17540958459511655,Cannot determine,Safe,Safe,Safe
+http://dens.tv,0,0.12181023279526822,Cannot determine,Safe,Safe,Safe
+http://fintables.com,0,0.2221148912469839,Cannot determine,Cannot determine,Safe,Safe
+http://tiendeo.com.ar,0,0.004913137656245643,Safe,Safe,Safe,Safe
+http://runnymede.gov.uk,0,0.004462824124720272,Safe,Safe,Safe,Safe
+http://semrush.net,0,0.1923102549011287,Cannot determine,Safe,Safe,Safe
+http://yorkshiredales.org.uk,0,0.003989197148308897,Safe,Safe,Safe,Safe
+http://xnxx.health,0,0.6347556306379528,Cannot determine,Cannot determine,Cannot determine,Phishing
+http://dual-s-msedge.net,0,0.2604849329318069,Cannot determine,Cannot determine,Safe,Safe
+http://dnsfilter.com,0,0.2221148912469839,Cannot determine,Cannot determine,Safe,Safe
+http://mixi.jp,0,0.10933834166656442,Cannot determine,Safe,Safe,Safe
+http://onamae.com,0,0.17540958459511655,Cannot determine,Safe,Safe,Safe
+http://gsed.co.za,0,0.004033354567298505,Safe,Safe,Safe,Safe
+http://explee.com,0,0.1828115475146501,Cannot determine,Safe,Safe,Safe
+http://ambientcg.com,0,0.20154113720160075,Cannot determine,Cannot determine,Safe,Safe
+http://googleusercontent.com,0,0.1777549870565901,Cannot determine,Safe,Safe,Safe
+http://sexybluefilm.com,0,0.2051923578393469,Cannot determine,Cannot determine,Safe,Safe
+http://plausible.io,0,0.1068233018356236,Cannot determine,Safe,Safe,Safe
+http://apart.pl,0,0.09767564598438465,Safe,Safe,Safe,Safe
+http://atptour.com,0,0.1923102549011287,Cannot determine,Safe,Safe,Safe
+http://fotor.com,0,0.17760194142566352,Cannot determine,Safe,Safe,Safe
+http://eastmoney.com,0,0.191856928839271,Cannot determine,Safe,Safe,Safe
+http://anidoor.me,0,0.10925289473212459,Cannot determine,Safe,Safe,Safe
+http://lifeome.com,0,0.18122797553447154,Cannot determine,Safe,Safe,Safe
+http://ixiixslz.cc,0,0.08892421567589837,Safe,Safe,Safe,Safe
+http://erome.com,0,0.169485825229607,Cannot determine,Safe,Safe,Safe
+http://freecounterstat.com,0,0.18419978923958125,Cannot determine,Safe,Safe,Safe
+http://josaa.nic.in,0,0.0049768274676290575,Safe,Safe,Safe,Safe
+http://socialshopwave.com,0,0.19560627487071755,Cannot determine,Safe,Safe,Safe
+http://bidease.com,0,0.2039512326179718,Cannot determine,Cannot determine,Safe,Safe
+http://gensee.com,0,0.1828115475146501,Cannot determine,Safe,Safe,Safe
+http://genesisedu.net,0,0.17121418208025138,Cannot determine,Safe,Safe,Safe
+http://tribalwars.nl,0,0.10354775872912787,Cannot determine,Safe,Safe,Safe
+http://google.jo,0,0.08845553289013604,Safe,Safe,Safe,Safe
+http://nameserver.net.au,0,0.003571991203381031,Safe,Safe,Safe,Safe
+http://vku.edu.kz,0,0.006504050462781804,Safe,Safe,Safe,Safe
+http://viviendaneuquen.gov.ar,0,0.0034864429733332965,Safe,Safe,Safe,Safe
+http://christianworldmedia.com,0,0.19797599927900622,Cannot determine,Safe,Safe,Safe
+http://opencaching.de,0,0.10636460070074848,Cannot determine,Safe,Safe,Safe
+http://artrabbit.com,0,0.18256813222182644,Cannot determine,Safe,Safe,Safe
+http://telekom-profis.de,0,0.13437946526933325,Cannot determine,Safe,Safe,Safe
+http://littlepinepark.com,0,0.1982662734331008,Cannot determine,Safe,Safe,Safe
+http://swadpia.co.kr,0,0.0027870441909757307,Safe,Safe,Safe,Safe
+http://blogvivi.com,0,0.1867307672191788,Cannot determine,Safe,Safe,Safe
+http://awsdns-39.net,0,0.4755886693397256,Cannot determine,Cannot determine,Cannot determine,Cannot determine
+http://thairath.co.th,0,0.0019340553414026525,Safe,Safe,Safe,Safe
+http://sexsi-pay.life,0,0.3848748681793209,Cannot determine,Cannot determine,Cannot determine,Safe
+http://mopix.cc,0,0.10734069755921892,Cannot determine,Safe,Safe,Safe
+http://ndhealth.gov,0,0.20783979657307758,Cannot determine,Cannot determine,Safe,Safe
+http://cyderes.cloud,0,0.4941167715858845,Cannot determine,Cannot determine,Cannot determine,Cannot determine
+http://bsgslb.cn,0,0.09919556312149547,Safe,Safe,Safe,Safe
+http://adm-vidnoe.ru,0,0.15572115632706765,Cannot determine,Safe,Safe,Safe
+http://mediavacanze.com,0,0.18656612184555402,Cannot determine,Safe,Safe,Safe
+http://pulumi.com,0,0.18742593434589908,Cannot determine,Safe,Safe,Safe
+http://ubnt.com,0,0.21140178365572812,Cannot determine,Cannot determine,Safe,Safe
+http://awsdns-30.net,0,0.4755886693397256,Cannot determine,Cannot determine,Cannot determine,Cannot determine
+http://cp.sk,0,0.1565588468878847,Cannot determine,Safe,Safe,Safe
+http://dotti2.jp,0,0.14716515439817887,Cannot determine,Safe,Safe,Safe
+http://nebraskaaz.com,0,0.20226793393191275,Cannot determine,Cannot determine,Safe,Safe
+http://tamm.abudhabi,0,0.8513800210359969,Cannot determine,Phishing,Phishing,Phishing
+http://markmonitor.com,0,0.17866462145006148,Cannot determine,Safe,Safe,Safe
+http://smile-insurances.com,0,0.21214071024898032,Cannot determine,Cannot determine,Safe,Safe
+http://motocard.com,0,0.1732708734986362,Cannot determine,Safe,Safe,Safe
+http://dingqiaokeji.com,0,0.20213591149812574,Cannot determine,Cannot determine,Safe,Safe
+http://timelessmyths.com,0,0.18144230355994043,Cannot determine,Safe,Safe,Safe
+http://calgary-real-estate.com,0,0.21801148850650756,Cannot determine,Cannot determine,Safe,Safe
+http://edmonton.ca,0,0.10414654648927858,Cannot determine,Safe,Safe,Safe
+http://ehime-clubeyes.com,0,0.2161442383474743,Cannot determine,Cannot determine,Safe,Safe
+http://bundespolizei.de,0,0.10487334003514483,Cannot determine,Safe,Safe,Safe
+http://radiantviewer.com,0,0.20142347386393308,Cannot determine,Cannot determine,Safe,Safe
+http://desmos.com,0,0.17540958459511655,Cannot determine,Safe,Safe,Safe
+http://sextops.blog,0,0.33504572364267776,Cannot determine,Cannot determine,Cannot determine,Safe
+http://mediateluk.com,0,0.20576039864892962,Cannot determine,Cannot determine,Safe,Safe
+http://novogar.com.ar,0,0.004185557222276831,Safe,Safe,Safe,Safe
+http://hipodrom.com,0,0.1829562270578294,Cannot determine,Safe,Safe,Safe
+http://whatsapp.net,0,0.1867307672191788,Cannot determine,Safe,Safe,Safe
+http://socialmediagirls.com,0,0.18487171863069773,Cannot determine,Safe,Safe,Safe
+http://bebanjo.net,0,0.18122797553447154,Cannot determine,Safe,Safe,Safe
+http://zohocal.com,0,0.17718829161947555,Cannot determine,Safe,Safe,Safe
+http://tmobile-digital.com,0,0.21618105021925346,Cannot determine,Cannot determine,Safe,Safe
+http://e-sudoku.fr,0,0.16959227826630097,Cannot determine,Safe,Safe,Safe
+http://lordseriallofak.life,0,0.30453697410694863,Cannot determine,Cannot determine,Cannot determine,Safe
+http://sberbank-tele.com,0,0.23578408733176026,Cannot determine,Cannot determine,Safe,Safe
+http://your-server.de,0,0.12520456073626213,Cannot determine,Safe,Safe,Safe
+http://ea.com,0,0.2264504961737074,Cannot determine,Cannot determine,Safe,Safe
+http://botman.ninja,0,0.48039334889189805,Cannot determine,Cannot determine,Cannot determine,Cannot determine
+http://panglima88b.site,0,0.6185419207500286,Cannot determine,Cannot determine,Cannot determine,Phishing
+http://championhive.co.uk,0,0.0021376941712543257,Safe,Safe,Safe,Safe
+http://sud.kz,0,0.1321327482479425,Cannot determine,Safe,Safe,Safe
+http://cambuilder.com,0,0.20576039864892962,Cannot determine,Cannot determine,Safe,Safe
+http://amx1.net,0,0.265936882993377,Cannot determine,Cannot determine,Safe,Safe
+http://sabin.com.br,0,0.005830006214045384,Safe,Safe,Safe,Safe
+http://westminsterpages.co.uk,0,0.002110341828026958,Safe,Safe,Safe,Safe
+http://ifdress.com,0,0.2039512326179718,Cannot determine,Cannot determine,Safe,Safe
+http://googletagmanager.com,0,0.17089814441526974,Cannot determine,Safe,Safe,Safe
+http://freefiremobile.com,0,0.17157184013627877,Cannot determine,Safe,Safe,Safe
+http://visualcapitalist.com,0,0.18259047408504972,Cannot determine,Safe,Safe,Safe
+http://telmex.net.ar,0,0.004612642779866145,Safe,Safe,Safe,Safe
+http://coconuts.co,0,0.0867116447475562,Safe,Safe,Safe,Safe
+http://kandji.io,0,0.10773953190220732,Cannot determine,Safe,Safe,Safe
+http://haludunia7.com,0,0.30751537313409255,Cannot determine,Cannot determine,Cannot determine,Safe
+http://dns-finder.com,0,0.24857163779612026,Cannot determine,Cannot determine,Safe,Safe
+http://zonatri.hr,0,0.10925289473212459,Cannot determine,Safe,Safe,Safe
+http://dns-china.cn,0,0.13962877788638928,Cannot determine,Safe,Safe,Safe
+http://emory.edu,0,0.1967111629566445,Cannot determine,Safe,Safe,Safe
+http://badi-info.ch,0,0.16113807173916375,Cannot determine,Safe,Safe,Safe
+http://pangle.io,0,0.11695236896659289,Cannot determine,Safe,Safe,Safe
+http://bhphotovideo.com,0,0.1894244706238173,Cannot determine,Safe,Safe,Safe
+http://fabricstudio.net,0,0.21347320467736264,Cannot determine,Cannot determine,Safe,Safe
+http://365it.ru,0,0.250013888496701,Cannot determine,Cannot determine,Safe,Safe
+http://ioref.io,0,0.09767564598438465,Safe,Safe,Safe,Safe
+http://tursab.org.tr,0,0.004612642779866145,Safe,Safe,Safe,Safe
+http://tsyndicate.com,0,0.20576039864892962,Cannot determine,Cannot determine,Safe,Safe
+http://zaci9.com,0,0.2618549423737914,Cannot determine,Cannot determine,Safe,Safe
+http://tencent.com,0,0.17069437626054698,Cannot determine,Safe,Safe,Safe
+http://instructables.com,0,0.2091147967484005,Cannot determine,Cannot determine,Safe,Safe
+http://mercadolibre.cl,0,0.1039322061014355,Cannot determine,Safe,Safe,Safe
+http://beforward.jp,0,0.11343519120789584,Cannot determine,Safe,Safe,Safe
+http://mailkeep.net,0,0.19310061919587743,Cannot determine,Safe,Safe,Safe
+http://nordicweather.net,0,0.19121313503489032,Cannot determine,Safe,Safe,Safe
+http://servicos.gov.br,0,0.004231423450358253,Safe,Safe,Safe,Safe
+http://qvc.jp,0,0.1321327482479425,Cannot determine,Safe,Safe,Safe
+http://pptechnology.cc,0,0.10206687119016566,Cannot determine,Safe,Safe,Safe
+http://acharya.ac.in,0,0.0020832049847704366,Safe,Safe,Safe,Safe
+http://shardeum.org,0,0.20783979657307758,Cannot determine,Cannot determine,Safe,Safe
+http://untmp.com,0,0.1967111629566445,Cannot determine,Safe,Safe,Safe
+http://manifestbeardlozenge.com,0,0.20437132852731607,Cannot determine,Cannot determine,Safe,Safe
+http://ues.edu.sv,0,0.005912160987659923,Safe,Safe,Safe,Safe
+http://foes.de,0,0.10933834166656442,Cannot determine,Safe,Safe,Safe
+http://flashscore.com.ve,0,0.004214565334791764,Safe,Safe,Safe,Safe
+http://gupshup.ai,0,0.10152204189945296,Cannot determine,Safe,Safe,Safe
+http://symfony-project.org,0,0.231413173804171,Cannot determine,Cannot determine,Safe,Safe
+http://awsdns-cn-35.net,0,0.5260974526071804,Cannot determine,Cannot determine,Cannot determine,Cannot determine
+http://hjwzw.com,0,0.1967111629566445,Cannot determine,Safe,Safe,Safe
+http://brandanalis.com,0,0.1978440749310799,Cannot determine,Safe,Safe,Safe
+http://pulsejackpotonline.com,0,0.19954808115399658,Cannot determine,Safe,Safe,Safe
+http://foz.pr.gov.br,0,0.00017997673790749857,Safe,Safe,Safe,Safe
+http://jewishfederations.org,0,0.20149804488485523,Cannot determine,Cannot determine,Safe,Safe
+http://ivfree.asia,0,0.3127589199574388,Cannot determine,Cannot determine,Cannot determine,Safe
+http://jailatm.com,0,0.1923102549011287,Cannot determine,Safe,Safe,Safe
+http://astrospace.it,0,0.10354775872912787,Cannot determine,Safe,Safe,Safe
+http://tivoli.dk,0,0.10773953190220732,Cannot determine,Safe,Safe,Safe
+http://express.com,0,0.1923102549011287,Cannot determine,Safe,Safe,Safe
+http://electrodepot.fr,0,0.09727711420756009,Safe,Safe,Safe,Safe
+http://kuplusrazu.ru,0,0.09265112583954888,Safe,Safe,Safe,Safe
+http://argencasas.com,0,0.18457738321503805,Cannot determine,Safe,Safe,Safe
+http://clym.io,0,0.12181023279526822,Cannot determine,Safe,Safe,Safe
+http://tendacn.com,0,0.1923102549011287,Cannot determine,Safe,Safe,Safe
+http://ble.ir,0,0.1321327482479425,Cannot determine,Safe,Safe,Safe
+http://markedu.com.cn,0,0.004913137656245643,Safe,Safe,Safe,Safe
+http://arc-msedge.net,0,0.24436911247650092,Cannot determine,Cannot determine,Safe,Safe
+http://digitalnature.org,0,0.19396694886847662,Cannot determine,Safe,Safe,Safe
+http://akahost.net,0,0.1923102549011287,Cannot determine,Safe,Safe,Safe
+http://2-azqiin.cam,0,0.3507194001401011,Cannot determine,Cannot determine,Cannot determine,Safe
+http://gcdn.co,0,0.10933834166656442,Cannot determine,Safe,Safe,Safe
+http://otenki.com,0,0.2001194465441564,Cannot determine,Cannot determine,Safe,Safe
+http://otcpharm.ru,0,0.11125465627765052,Cannot determine,Safe,Safe,Safe
+http://openx.net,0,0.1826793290034395,Cannot determine,Safe,Safe,Safe
+http://marieclaire.fr,0,0.09411206603656834,Safe,Safe,Safe,Safe
+http://bilibili.com,0,0.15850739273658096,Cannot determine,Safe,Safe,Safe
+http://freelancer.com,0,0.18457738321503805,Cannot determine,Safe,Safe,Safe
+http://bytefcdn-oversea.com,0,0.2337724874314752,Cannot determine,Cannot determine,Safe,Safe
+http://dailyinnovation.biz,0,0.18028723706319857,Cannot determine,Safe,Safe,Safe
+http://fronius.com,0,0.2039512326179718,Cannot determine,Cannot determine,Safe,Safe
+http://azenv.net,0,0.1826793290034395,Cannot determine,Safe,Safe,Safe
+http://optilog-global.com,0,0.20554070476390573,Cannot determine,Cannot determine,Safe,Safe
+http://appi.org,0,0.1945217828449448,Cannot determine,Safe,Safe,Safe
+http://australianopenshop.com,0,0.19731389557263465,Cannot determine,Safe,Safe,Safe
+http://uk4ru.com,0,0.2618549423737914,Cannot determine,Cannot determine,Safe,Safe
+http://urubupunga.com.br,0,0.0037743617042537963,Safe,Safe,Safe,Safe
+http://phitku.com,0,0.21349994821262105,Cannot determine,Cannot determine,Safe,Safe
+http://vinted.fr,0,0.11695236896659289,Cannot determine,Safe,Safe,Safe
+http://kisskissplay.com,0,0.18193199754355893,Cannot determine,Safe,Safe,Safe
+http://filmyfly.host,0,0.32762511291243973,Cannot determine,Cannot determine,Cannot determine,Safe
+http://hngangjiegou.com,0,0.1942200530380039,Cannot determine,Safe,Safe,Safe
+http://metallprofil.ru,0,0.10707934891805031,Cannot determine,Safe,Safe,Safe
+http://joinsoles.com,0,0.18830479665160596,Cannot determine,Safe,Safe,Safe
+http://freelancer.pk,0,0.10140233307094776,Cannot determine,Safe,Safe,Safe
+http://44pk1.com,0,0.424948546426511,Cannot determine,Cannot determine,Cannot determine,Cannot determine
+http://hentaila.online,0,0.6247954082867484,Cannot determine,Cannot determine,Cannot determine,Phishing
+http://scalibur.io,0,0.11125465627765052,Cannot determine,Safe,Safe,Safe
+http://yu-waku.biz,0,0.2776676742125694,Cannot determine,Cannot determine,Safe,Safe
+http://koselarab.com,0,0.20154113720160075,Cannot determine,Cannot determine,Safe,Safe
+http://giftopi.net,0,0.1923102549011287,Cannot determine,Safe,Safe,Safe
+http://allowflash.com,0,0.18457738321503805,Cannot determine,Safe,Safe,Safe
+http://uss-theurgy.com,0,0.24764199531596312,Cannot determine,Cannot determine,Safe,Safe
+http://chls.pro,0,0.21140178365572812,Cannot determine,Cannot determine,Safe,Safe
+http://youyoutime.jp,0,0.10354775872912787,Cannot determine,Safe,Safe,Safe
+http://samsungapps.com,0,0.18159883948535738,Cannot determine,Safe,Safe,Safe
+http://eternallybored.org,0,0.18615038601813416,Cannot determine,Safe,Safe,Safe
+http://moatads.com,0,0.18122797553447154,Cannot determine,Safe,Safe,Safe
+http://koshlink14.com,0,0.43023530840311514,Cannot determine,Cannot determine,Cannot determine,Cannot determine
+http://landairexpress.com,0,0.20545815967134842,Cannot determine,Cannot determine,Safe,Safe
+http://cloudsearchapp.com,0,0.19560627487071755,Cannot determine,Safe,Safe,Safe
+http://rtnsvc.com,0,0.2001194465441564,Cannot determine,Cannot determine,Safe,Safe
+http://gotolstoy.com,0,0.17366825140636896,Cannot determine,Safe,Safe,Safe
+http://jtvnw.net,0,0.1826793290034395,Cannot determine,Safe,Safe,Safe
+http://taboola.com,0,0.17718829161947555,Cannot determine,Safe,Safe,Safe
+http://gq.com,0,0.2264504961737074,Cannot determine,Cannot determine,Safe,Safe
+http://hoteles-madrid.net,0,0.22915139791902397,Cannot determine,Cannot determine,Safe,Safe
+http://playingcards.io,0,0.11436296804145525,Cannot determine,Safe,Safe,Safe
+http://kksecurityhome.com,0,0.1982662734331008,Cannot determine,Safe,Safe,Safe
+http://peoplesgasdelivery.com,0,0.1958738671763499,Cannot determine,Safe,Safe,Safe
+http://masterross.net,0,0.17623852595552866,Cannot determine,Safe,Safe,Safe
+http://factoryfurnitureout.com,0,0.18081709161625462,Cannot determine,Safe,Safe,Safe
+http://bisegrw.edu.pk,0,0.005256001901130818,Safe,Safe,Safe,Safe
+http://evcdn.de,0,0.09767564598438465,Safe,Safe,Safe,Safe
+http://kounta.com,0,0.2001194465441564,Cannot determine,Cannot determine,Safe,Safe
+http://pharos.sh,0,0.09919556312149547,Safe,Safe,Safe,Safe
+http://alash.kz,0,0.10734069755921892,Cannot determine,Safe,Safe,Safe
+http://aham.jp,0,0.10933834166656442,Cannot determine,Safe,Safe,Safe
+http://cosmicarenalounge.com,0,0.18708919055602857,Cannot determine,Safe,Safe,Safe
+http://spiegel.de,0,0.09873894255588593,Safe,Safe,Safe,Safe
+http://takaratomy-arts.co.jp,0,0.002292586597004808,Safe,Safe,Safe,Safe
+http://ekempy.cz,0,0.10773953190220732,Cannot determine,Safe,Safe,Safe
+http://iclei.org,0,0.1967111629566445,Cannot determine,Safe,Safe,Safe
+http://waveshare.com,0,0.20154113720160075,Cannot determine,Cannot determine,Safe,Safe
+http://ambito.com,0,0.18742593434589908,Cannot determine,Safe,Safe,Safe
+http://jugandoonline.com.ar,0,0.004013276756262206,Safe,Safe,Safe,Safe
+http://squaredranken.com,0,0.20142347386393308,Cannot determine,Cannot determine,Safe,Safe
+http://amazonses.com,0,0.18256813222182644,Cannot determine,Safe,Safe,Safe
+http://lexisnexis.com,0,0.18781186193415,Cannot determine,Safe,Safe,Safe
+http://kohsamuisocial.com,0,0.1820051411603919,Cannot determine,Safe,Safe,Safe
+http://atmob2b.net,0,0.27384162026711506,Cannot determine,Cannot determine,Safe,Safe
+http://innovafamily.pe,0,0.10903080025465689,Cannot determine,Safe,Safe,Safe
+http://functionpoint.com,0,0.17461995207335554,Cannot determine,Safe,Safe,Safe
+http://51chengcai.cn,0,0.24127569017403552,Cannot determine,Cannot determine,Safe,Safe
+http://echomoderne.fr,0,0.09909270150848142,Safe,Safe,Safe,Safe
+http://momitablog.com,0,0.1813907698647782,Cannot determine,Safe,Safe,Safe
+http://edgar-online.com,0,0.23800129669227257,Cannot determine,Cannot determine,Safe,Safe
+http://kingroyal-bonusday.icu,0,0.2276718623698271,Cannot determine,Cannot determine,Safe,Safe
+http://goodreads.com,0,0.18830479665160596,Cannot determine,Safe,Safe,Safe
+http://mundialloterias.com,0,0.20238008934727955,Cannot determine,Cannot determine,Safe,Safe
+http://cordlessmedia.com,0,0.1867430490125437,Cannot determine,Safe,Safe,Safe
+http://ecelebritymirror.com,0,0.1730541942642364,Cannot determine,Safe,Safe,Safe
+http://nsfw.xxx,0,0.1730338759893857,Cannot determine,Safe,Safe,Safe
+http://izbirkom.ru,0,0.10414654648927858,Cannot determine,Safe,Safe,Safe
+http://bankofabyssinia.com,0,0.18660677578001952,Cannot determine,Safe,Safe,Safe
+http://fantasilandia.cl,0,0.09316285866307472,Safe,Safe,Safe,Safe
+http://elpais.com,0,0.21349994821262105,Cannot determine,Cannot determine,Safe,Safe
+http://uidaho.edu,0,0.18742593434589908,Cannot determine,Safe,Safe,Safe
+http://2young2drink.com,0,0.44836072537132127,Cannot determine,Cannot determine,Cannot determine,Cannot determine
+http://kkonline.in,0,0.08892421567589837,Safe,Safe,Safe,Safe
+http://career.go.kr,0,0.002461320078954748,Safe,Safe,Safe,Safe
+http://countrydelight.in,0,0.11400461244670963,Cannot determine,Safe,Safe,Safe
+http://heng36.money,0,0.7108412243838825,Cannot determine,Cannot determine,Phishing,Phishing
+http://bit.ly,0,0.1321327482479425,Cannot determine,Safe,Safe,Safe
+http://videojs.com,0,0.2039512326179718,Cannot determine,Cannot determine,Safe,Safe
+http://chaturbate.com,0,0.19661480098530149,Cannot determine,Safe,Safe,Safe
+http://tkmaxx.com,0,0.18742593434589908,Cannot determine,Safe,Safe,Safe
+http://ub.edu,0,0.2026261462975313,Cannot determine,Cannot determine,Safe,Safe
+http://pomponik.pl,0,0.09505030235063498,Safe,Safe,Safe,Safe
+http://xn--72ca2bsl7gxbd4m7c.cc,0,0.8775252272930695,Cannot determine,Phishing,Phishing,Phishing
+http://yyjszzs.net,0,0.18122797553447154,Cannot determine,Safe,Safe,Safe
+http://centralva.net,0,0.18256813222182644,Cannot determine,Safe,Safe,Safe
+http://kmcert.com,0,0.18742593434589908,Cannot determine,Safe,Safe,Safe
+http://dataexperien.dev,0,0.18193199754355893,Cannot determine,Safe,Safe,Safe
+http://bertrand.pt,0,0.10414654648927858,Cannot determine,Safe,Safe,Safe
+http://incognia.com,0,0.17687319093417633,Cannot determine,Safe,Safe,Safe
+http://google.cl,0,0.09128449535823006,Safe,Safe,Safe,Safe
+http://mydrreddys.com,0,0.17623852595552866,Cannot determine,Safe,Safe,Safe
+http://radixhealth.com,0,0.2097261285079689,Cannot determine,Cannot determine,Safe,Safe
+http://airee.ru,0,0.09767564598438465,Safe,Safe,Safe,Safe
+http://jahitbaju.cc,0,0.10057354194796186,Cannot determine,Safe,Safe,Safe
+http://cdn301.xyz,0,0.4826619017093517,Cannot determine,Cannot determine,Cannot determine,Cannot determine
+http://tiangolo.com,0,0.19310061919587743,Cannot determine,Safe,Safe,Safe
+http://cnbc.com,0,0.1730338759893857,Cannot determine,Safe,Safe,Safe
+http://kavkaz-uzel.eu,0,0.12358623456433483,Cannot determine,Safe,Safe,Safe
+http://18letpornovideos.online,0,0.8697743037748197,Cannot determine,Phishing,Phishing,Phishing
+http://wetsuitwearhouse.com,0,0.1910316056061385,Cannot determine,Safe,Safe,Safe
+http://yusen-logistics.com,0,0.22370201244517351,Cannot determine,Cannot determine,Safe,Safe
+http://dns.mn,0,0.11647574569463219,Cannot determine,Safe,Safe,Safe
+http://neoflex.ru,0,0.10925289473212459,Cannot determine,Safe,Safe,Safe
+http://pocketcasts.com,0,0.18159883948535738,Cannot determine,Safe,Safe,Safe
+http://collegextra.com,0,0.19266045042511248,Cannot determine,Safe,Safe,Safe
+http://pantip.com,0,0.2001194465441564,Cannot determine,Cannot determine,Safe,Safe
+http://forwhomthecowbelltolls.com,0,0.17395717344036896,Cannot determine,Safe,Safe,Safe
+http://63rt.online,0,0.8168743026584689,Cannot determine,Phishing,Phishing,Phishing
+http://altynauto.kz,0,0.1068233018356236,Cannot determine,Safe,Safe,Safe
+http://kisskh.asia,0,0.27725997524753465,Cannot determine,Cannot determine,Safe,Safe
+http://kgns3.com,0,0.27963162690297705,Cannot determine,Cannot determine,Safe,Safe
+http://wisportsheroics.com,0,0.18419978923958125,Cannot determine,Safe,Safe,Safe
+http://ebay.es,0,0.10933834166656442,Cannot determine,Safe,Safe,Safe
+http://sonarconsuenos.co,0,0.08549770104134798,Safe,Safe,Safe,Safe
+http://ensalud.org,0,0.21615810867201599,Cannot determine,Cannot determine,Safe,Safe
+http://watergatebay.co.uk,0,0.0020960390366498833,Safe,Safe,Safe,Safe
+http://verisoul.ai,0,0.11125465627765052,Cannot determine,Safe,Safe,Safe
+http://awesome.cloud,0,0.5093208229664161,Cannot determine,Cannot determine,Cannot determine,Cannot determine
+http://feedburner.com,0,0.19325216019634772,Cannot determine,Safe,Safe,Safe
+http://msedge.net,0,0.1828115475146501,Cannot determine,Safe,Safe,Safe
+http://gtm-a2b2.com,0,0.4629481109643403,Cannot determine,Cannot determine,Cannot determine,Cannot determine
+http://cozy-mystery.com,0,0.2161895137288009,Cannot determine,Cannot determine,Safe,Safe
+http://pages.dev,0,0.1967111629566445,Cannot determine,Safe,Safe,Safe
+http://tandfonline.com,0,0.1978440749310799,Cannot determine,Safe,Safe,Safe
+http://blogprosite.co.uk,0,0.0023247521381504006,Safe,Safe,Safe,Safe
+http://ticketmaster.no,0,0.10707934891805031,Cannot determine,Safe,Safe,Safe
+http://duet-czluchow.pl,0,0.13625087567578217,Cannot determine,Safe,Safe,Safe
+http://enrollbasis.com,0,0.20104319284906955,Cannot determine,Cannot determine,Safe,Safe
+http://byrdcrouse.com,0,0.19661480098530149,Cannot determine,Safe,Safe,Safe
+http://weshrak.com,0,0.21615810867201599,Cannot determine,Cannot determine,Safe,Safe
+http://outsystems.app,0,0.18457738321503805,Cannot determine,Safe,Safe,Safe
+http://reddvideo.tube,0,0.3126833513793043,Cannot determine,Cannot determine,Cannot determine,Safe
+http://wbx2.com,0,0.265936882993377,Cannot determine,Cannot determine,Safe,Safe
+http://novapay.ua,0,0.09873894255588593,Safe,Safe,Safe,Safe
+http://uniteagainstbookbans.org,0,0.182206788367086,Cannot determine,Safe,Safe,Safe
+http://sbcloud.us,0,0.10152204189945296,Cannot determine,Safe,Safe,Safe
+http://buzzsneakers.rs,0,0.09727711420756009,Safe,Safe,Safe,Safe
+http://totalsecurity.com,0,0.19858157482170627,Cannot determine,Safe,Safe,Safe
+http://zoonova.ua,0,0.09170818202349089,Safe,Safe,Safe,Safe
+http://legalinsurrection.com,0,0.1976401527144004,Cannot determine,Safe,Safe,Safe
+http://johnsonfitness.com.tw,0,0.0036890524284243532,Safe,Safe,Safe,Safe
+http://shbet151.love,0,0.6913397966080416,Cannot determine,Cannot determine,Cannot determine,Phishing
+http://51kaig.cn,0,0.2152551011765321,Cannot determine,Cannot determine,Safe,Safe
+http://bloggersdelight.dk,0,0.1057850625774464,Cannot determine,Safe,Safe,Safe
+http://awsdns-06.com,0,0.49136428714117925,Cannot determine,Cannot determine,Cannot determine,Cannot determine
+http://manus.im,0,0.10734069755921892,Cannot determine,Safe,Safe,Safe
+http://microsoftcasualgames.com,0,0.18346464531410145,Cannot determine,Safe,Safe,Safe
+http://sentrybay.com,0,0.21162591317748614,Cannot determine,Cannot determine,Safe,Safe
+http://parsely.com,0,0.21615810867201599,Cannot determine,Cannot determine,Safe,Safe
+http://dnsmadeeasy.com,0,0.18457450704959644,Cannot determine,Safe,Safe,Safe
+http://platinumspinplus.com,0,0.18487171863069773,Cannot determine,Safe,Safe,Safe
+http://xnxx.com,0,0.1730338759893857,Cannot determine,Safe,Safe,Safe
+http://stanford.edu,0,0.20783979657307758,Cannot determine,Cannot determine,Safe,Safe
+http://11q.com.br,0,0.01446032309447406,Safe,Safe,Safe,Safe
+http://prizepicks.com,0,0.19661480098530149,Cannot determine,Safe,Safe,Safe
+http://fdb.pl,0,0.1321327482479425,Cannot determine,Safe,Safe,Safe
+http://loveread.ec,0,0.1015756689539717,Cannot determine,Safe,Safe,Safe
+http://mhot51.com,0,0.3480906391583299,Cannot determine,Cannot determine,Cannot determine,Safe
+http://gksmdns.com,0,0.1923102549011287,Cannot determine,Safe,Safe,Safe
+http://bidv.vn,0,0.10933834166656442,Cannot determine,Safe,Safe,Safe
+http://iacconline.org,0,0.18781186193415,Cannot determine,Safe,Safe,Safe
+http://pckcdn.net,0,0.18742593434589908,Cannot determine,Safe,Safe,Safe
+http://gamisco.com,0,0.18122797553447154,Cannot determine,Safe,Safe,Safe
+http://npr.org,0,0.19525660761686855,Cannot determine,Safe,Safe,Safe
+http://scored.co,0,0.09919556312149547,Safe,Safe,Safe,Safe
+http://shengao-valve.com,0,0.2303146423845522,Cannot determine,Cannot determine,Safe,Safe
+http://audible.fr,0,0.11752339376570742,Cannot determine,Safe,Safe,Safe
+http://hfoed.de,0,0.09767564598438465,Safe,Safe,Safe,Safe
+http://engrossonline.ro,0,0.09003064135036676,Safe,Safe,Safe,Safe
+http://padsquad.com,0,0.19705057026954384,Cannot determine,Safe,Safe,Safe
+http://spockee.io,0,0.10152204189945296,Cannot determine,Safe,Safe,Safe
+http://appspot.com,0,0.17718829161947555,Cannot determine,Safe,Safe,Safe
+http://savefrom.net,0,0.20783979657307758,Cannot determine,Cannot determine,Safe,Safe
+http://championcross.jp,0,0.10666930566553728,Cannot determine,Safe,Safe,Safe
+http://imocha.io,0,0.09919556312149547,Safe,Safe,Safe,Safe
+http://fas8t.co.uk,0,0.0052587957980851155,Safe,Safe,Safe,Safe
+http://vipnews.co.kr,0,0.0029976906180464572,Safe,Safe,Safe,Safe
+http://gumtree.com,0,0.1923102549011287,Cannot determine,Safe,Safe,Safe
+http://gunsandammo.com,0,0.18159883948535738,Cannot determine,Safe,Safe,Safe
+http://uchile.cl,0,0.09919556312149547,Safe,Safe,Safe,Safe
+http://jq5.casino,0,0.7594837089724203,Cannot determine,Cannot determine,Phishing,Phishing
+http://kaptursoftware.co.uk,0,0.001994866577425316,Safe,Safe,Safe,Safe
+http://dnspark.in,0,0.10925289473212459,Cannot determine,Safe,Safe,Safe
+http://mhlists.net,0,0.1923102549011287,Cannot determine,Safe,Safe,Safe
+http://ameba.jp,0,0.10734069755921892,Cannot determine,Safe,Safe,Safe
+http://accuair.io,0,0.09430446665063201,Safe,Safe,Safe,Safe
+http://sbicard.com,0,0.2039512326179718,Cannot determine,Cannot determine,Safe,Safe
+http://indianacomicconvention.com,0,0.1563647083849187,Cannot determine,Safe,Safe,Safe
+http://underarmour.es,0,0.09909270150848142,Safe,Safe,Safe,Safe
+http://abovedomains.com,0,0.1942200530380039,Cannot determine,Safe,Safe,Safe
+http://awsdns-50.com,0,0.49136428714117925,Cannot determine,Cannot determine,Cannot determine,Cannot determine
+http://marathon-photo.ru,0,0.11802346753684338,Cannot determine,Safe,Safe,Safe
+http://shop-pro.jp,0,0.145261975913992,Cannot determine,Safe,Safe,Safe
+http://aiv-delivery.net,0,0.22518132939705549,Cannot determine,Cannot determine,Safe,Safe
+http://met.ie,0,0.11647574569463219,Cannot determine,Safe,Safe,Safe
+http://vcdn.biz,0,0.21140178365572812,Cannot determine,Cannot determine,Safe,Safe
+http://edgekey.net,0,0.17069437626054698,Cannot determine,Safe,Safe,Safe
+http://indiandefencereview.com,0,0.17534819734522214,Cannot determine,Safe,Safe,Safe
+http://superwin9k1.com,0,0.4730111859393391,Cannot determine,Cannot determine,Cannot determine,Cannot determine
+http://sinaga123.pro,0,0.5509904636426849,Cannot determine,Cannot determine,Cannot determine,Cannot determine
+http://lelubricants.com,0,0.21347320467736264,Cannot determine,Cannot determine,Safe,Safe
+http://datasdylotto.website,0,0.7692540891015867,Cannot determine,Cannot determine,Phishing,Phishing
+http://stepik.org,0,0.21349994821262105,Cannot determine,Cannot determine,Safe,Safe
+http://mannheimer-morgen.de,0,0.10862976116258823,Cannot determine,Safe,Safe,Safe
+http://performgroup.com,0,0.17644605243810776,Cannot determine,Safe,Safe,Safe
+http://yeshukegeet.com,0,0.19266045042511248,Cannot determine,Safe,Safe,Safe
+http://betha.cloud,0,0.5330767507933329,Cannot determine,Cannot determine,Cannot determine,Cannot determine
+http://audiotrack.co.kr,0,0.0020040466627886636,Safe,Safe,Safe,Safe
+http://easebar.com,0,0.1923102549011287,Cannot determine,Safe,Safe,Safe
+http://plykit.es,0,0.11695236896659289,Cannot determine,Safe,Safe,Safe
+http://asapaogservices.com,0,0.18419978923958125,Cannot determine,Safe,Safe,Safe
+http://visie360blog.nl,0,0.40850964514625837,Cannot determine,Cannot determine,Cannot determine,Cannot determine
+http://ppiaf.org,0,0.1967111629566445,Cannot determine,Safe,Safe,Safe
+http://hookuplover.com,0,0.19266045042511248,Cannot determine,Safe,Safe,Safe
+http://butwhytho.net,0,0.18830479665160596,Cannot determine,Safe,Safe,Safe
+http://bloomtech.de,0,0.1068233018356236,Cannot determine,Safe,Safe,Safe
+http://afilias-nst.info,0,0.3469146808140054,Cannot determine,Cannot determine,Cannot determine,Safe
+http://mtu.ru,0,0.11647574569463219,Cannot determine,Safe,Safe,Safe
+http://shlib.life,0,0.32171705536307627,Cannot determine,Cannot determine,Cannot determine,Safe
+http://fastwebcounter.com,0,0.20545815967134842,Cannot determine,Cannot determine,Safe,Safe
+http://gl6lhofp6f.com,0,0.402539925172188,Cannot determine,Cannot determine,Cannot determine,Cannot determine
+http://casasicura.it,0,0.0907214703330177,Safe,Safe,Safe,Safe
+http://tamilsexvids.net,0,0.19717691383883315,Cannot determine,Safe,Safe,Safe
+http://yamibuy.net,0,0.2039512326179718,Cannot determine,Cannot determine,Safe,Safe
+http://rylkngdm.com,0,0.20783979657307758,Cannot determine,Cannot determine,Safe,Safe
+http://maybank2u.com.my,0,0.00720871760757271,Safe,Safe,Safe,Safe
+http://colombianwomen.net,0,0.18615038601813416,Cannot determine,Safe,Safe,Safe
+http://qimai.cn,0,0.10734069755921892,Cannot determine,Safe,Safe,Safe
+http://imagebam.com,0,0.1829562270578294,Cannot determine,Safe,Safe,Safe
+http://protek-group.ru,0,0.12138780187245025,Cannot determine,Safe,Safe,Safe
+http://shutterflycanada.ca,0,0.10586575946254335,Cannot determine,Safe,Safe,Safe
+http://host-food.ru,0,0.14837883845201583,Cannot determine,Safe,Safe,Safe
+http://omc-mail.de,0,0.16959227826630097,Cannot determine,Safe,Safe,Safe
+http://rajabandotdamai37.com,0,0.4536142786870301,Cannot determine,Cannot determine,Cannot determine,Cannot determine
+http://unimor.ac.id,0,0.002970266231231923,Safe,Safe,Safe,Safe
+http://ptv.com.pk,0,0.007154986441916869,Safe,Safe,Safe,Safe
+http://meddeviceonline.com,0,0.1704231432680395,Cannot determine,Safe,Safe,Safe
+http://processchecker.com,0,0.16922062803652152,Cannot determine,Safe,Safe,Safe
+http://pria-solo.space,0,0.5485164182499046,Cannot determine,Cannot determine,Cannot determine,Cannot determine
+http://indianporngirl.org,0,0.17074427956202898,Cannot determine,Safe,Safe,Safe
+http://kalkionline.com,0,0.18457450704959644,Cannot determine,Safe,Safe,Safe
+http://scoreapps.pro,0,0.17040860289535495,Cannot determine,Safe,Safe,Safe
+http://p-n.io,0,0.3887227335193865,Cannot determine,Cannot determine,Cannot determine,Safe
+http://customlogousa.com,0,0.17298207230170368,Cannot determine,Safe,Safe,Safe
+http://nvkb.ru,0,0.12181023279526822,Cannot determine,Safe,Safe,Safe
+http://xn--88-qsi5ap1c4c2a6e.com,0,0.9730937971421367,Phishing,Phishing,Phishing,Phishing
+http://knightlab.com,0,0.2221148912469839,Cannot determine,Cannot determine,Safe,Safe
+http://pe.net,0,0.2026261462975313,Cannot determine,Cannot determine,Safe,Safe
+http://backservice.ru,0,0.10636460070074848,Cannot determine,Safe,Safe,Safe
+http://mybluehost.me,0,0.10944035551151486,Cannot determine,Safe,Safe,Safe
+http://usa61mes.top,0,0.4094581435078439,Cannot determine,Cannot determine,Cannot determine,Cannot determine
+http://mctes.pt,0,0.10734069755921892,Cannot determine,Safe,Safe,Safe
+http://ksgmobile.net,0,0.21162591317748614,Cannot determine,Cannot determine,Safe,Safe
+http://sevt.sk,0,0.10933834166656442,Cannot determine,Safe,Safe,Safe
+http://esper.cloud,0,0.5148812065396536,Cannot determine,Cannot determine,Cannot determine,Cannot determine
+http://daylio.net,0,0.21349994821262105,Cannot determine,Cannot determine,Safe,Safe
+http://skimlinks.com,0,0.18256813222182644,Cannot determine,Safe,Safe,Safe
+http://needassistant.com,0,0.1840763725117338,Cannot determine,Safe,Safe,Safe
+http://fingersoft.net,0,0.18781186193415,Cannot determine,Safe,Safe,Safe
+http://vsco.co,0,0.09800933229179054,Safe,Safe,Safe,Safe
+http://nemuri-soudan.jp,0,0.14257876596573127,Cannot determine,Safe,Safe,Safe
+http://volcfcdndvs1.com,0,0.28975864357001585,Cannot determine,Cannot determine,Safe,Safe
+http://xnxx.es,0,0.09401572662841673,Safe,Safe,Safe,Safe
+http://coinall.ltd,0,0.1880621594913708,Cannot determine,Safe,Safe,Safe
+http://spintheblog.com,0,0.21871180603099974,Cannot determine,Cannot determine,Safe,Safe
+http://amazon.dev,0,0.2001194465441564,Cannot determine,Cannot determine,Safe,Safe
+http://kikkoman.co.jp,0,0.0022699440472185254,Safe,Safe,Safe,Safe
+http://vlitag.com,0,0.21349994821262105,Cannot determine,Cannot determine,Safe,Safe
+http://cndh.org.mx,0,0.0069261594642146375,Safe,Safe,Safe,Safe
+http://veiliginternetten.nl,0,0.08157956186692253,Safe,Safe,Safe,Safe
+http://btz.rest,0,0.3305554697824076,Cannot determine,Cannot determine,Cannot determine,Safe
+http://herokudns.com,0,0.21162591317748614,Cannot determine,Cannot determine,Safe,Safe
+http://zidanclub.ru,0,0.11343519120789584,Cannot determine,Safe,Safe,Safe
+http://magnetek.net,0,0.1732708734986362,Cannot determine,Safe,Safe,Safe
+http://sidearmsports.com,0,0.19121313503489032,Cannot determine,Safe,Safe,Safe
+http://lespro.ru,0,0.10773953190220732,Cannot determine,Safe,Safe,Safe
+http://ft.com,0,0.2264504961737074,Cannot determine,Cannot determine,Safe,Safe
+http://ipqualityscore.com,0,0.21286097002482984,Cannot determine,Cannot determine,Safe,Safe
+http://jyhdcfsb.com,0,0.20783979657307758,Cannot determine,Cannot determine,Safe,Safe
+http://greenxh.life,0,0.329500512552307,Cannot determine,Cannot determine,Cannot determine,Safe
+http://lordfilmslap.lat,0,0.1894244706238173,Cannot determine,Safe,Safe,Safe
+http://vodkaa.ru,0,0.10773953190220732,Cannot determine,Safe,Safe,Safe
+http://bdydns.com,0,0.2001194465441564,Cannot determine,Cannot determine,Safe,Safe
+http://lassa.com,0,0.1826793290034395,Cannot determine,Safe,Safe,Safe
+http://see.gov.np,0,0.007154986441916869,Safe,Safe,Safe,Safe
+http://vexelweb.com,0,0.19310061919587743,Cannot determine,Safe,Safe,Safe
+http://record.pt,0,0.10773953190220732,Cannot determine,Safe,Safe,Safe
+http://kilat404enjoy.com,0,0.6184400320640684,Cannot determine,Cannot determine,Cannot determine,Phishing
+http://ets.org,0,0.214926383778708,Cannot determine,Cannot determine,Safe,Safe
+http://themoscowtimes.com,0,0.1731139408624673,Cannot determine,Safe,Safe,Safe
+http://kpd.digital,0,0.7819606667785962,Cannot determine,Cannot determine,Phishing,Phishing
+http://handicap-love.de,0,0.13625087567578217,Cannot determine,Safe,Safe,Safe
+http://prvlimburg.nl,0,0.10944035551151486,Cannot determine,Safe,Safe,Safe
+http://net-empregos.com,0,0.22518132939705549,Cannot determine,Cannot determine,Safe,Safe
+http://thecountrycook.net,0,0.17953054777526578,Cannot determine,Safe,Safe,Safe
+http://paymaya.com,0,0.16685867595466006,Cannot determine,Safe,Safe,Safe
+http://mingky13.net,0,0.4094581435078439,Cannot determine,Cannot determine,Cannot determine,Cannot determine
+http://farpost.ru,0,0.10925289473212459,Cannot determine,Safe,Safe,Safe
+http://6qdgn5ym.com,0,0.4094581435078439,Cannot determine,Cannot determine,Cannot determine,Cannot determine
+http://tema-telecom.info,0,0.3624799821983627,Cannot determine,Cannot determine,Cannot determine,Safe
+http://wotpack.ru,0,0.11752339376570742,Cannot determine,Safe,Safe,Safe
+http://bd89.biz,0,0.30984833093534375,Cannot determine,Cannot determine,Cannot determine,Safe
+http://tel.meet,0,0.27874615140109404,Cannot determine,Cannot determine,Safe,Safe
+http://russianriverbrewing.com,0,0.19235976734893487,Cannot determine,Safe,Safe,Safe
+http://dribbble.com,0,0.19310061919587743,Cannot determine,Safe,Safe,Safe
+http://honesttrend.us,0,0.1010370770583161,Cannot determine,Safe,Safe,Safe
+http://paper.wf,0,0.10734069755921892,Cannot determine,Safe,Safe,Safe
+http://clarityvoice.net,0,0.19717691383883315,Cannot determine,Safe,Safe,Safe
+http://sushianimes.com.br,0,0.004161480725248894,Safe,Safe,Safe,Safe
+http://yellowblue.io,0,0.09592012983580529,Safe,Safe,Safe,Safe
+http://dbankcloud.ru,0,0.10944035551151486,Cannot determine,Safe,Safe,Safe
+http://dropmms.forum,0,0.4733162422478289,Cannot determine,Cannot determine,Cannot determine,Cannot determine
+http://awsdns-55.net,0,0.4598224488991165,Cannot determine,Cannot determine,Cannot determine,Cannot determine
+http://xuanshuge.net,0,0.191856928839271,Cannot determine,Safe,Safe,Safe
+http://heks.ch,0,0.10933834166656442,Cannot determine,Safe,Safe,Safe
+http://boutell.com,0,0.1923102549011287,Cannot determine,Safe,Safe,Safe
+http://inno3.fr,0,0.13747461739469444,Cannot determine,Safe,Safe,Safe
+http://lshtm.ac.uk,0,0.0035385804332281924,Safe,Safe,Safe,Safe
+http://trainerize.com,0,0.19661480098530149,Cannot determine,Safe,Safe,Safe
+http://khoros.com,0,0.1828115475146501,Cannot determine,Safe,Safe,Safe
+http://readingplus.com,0,0.22800183924779108,Cannot determine,Cannot determine,Safe,Safe
+http://dragonalliance.com,0,0.18870237220509864,Cannot determine,Safe,Safe,Safe
+http://ipinfo.io,0,0.08845553289013604,Safe,Safe,Safe,Safe
+http://amcodev.me,0,0.10152204189945296,Cannot determine,Safe,Safe,Safe
+http://aboutads.info,0,0.3411783834922438,Cannot determine,Cannot determine,Cannot determine,Safe
+http://shtyl.ru,0,0.11786204840828833,Cannot determine,Safe,Safe,Safe
+http://stef-mar.pl,0,0.1806913205763713,Cannot determine,Safe,Safe,Safe
+http://thebalkanadventures.com,0,0.2073666249082864,Cannot determine,Cannot determine,Safe,Safe
+http://fler.cz,0,0.12181023279526822,Cannot determine,Safe,Safe,Safe
+http://hzmdmz.com,0,0.17104736469313045,Cannot determine,Safe,Safe,Safe
+http://alriyadh.com,0,0.20783979657307758,Cannot determine,Cannot determine,Safe,Safe
+http://domaintechnik.at,0,0.10666930566553728,Cannot determine,Safe,Safe,Safe
+http://cyclonicwx.com,0,0.17934686906323524,Cannot determine,Safe,Safe,Safe
+http://cyphervpn.pro,0,0.18830479665160596,Cannot determine,Safe,Safe,Safe
+http://doi.net,0,0.214926383778708,Cannot determine,Cannot determine,Safe,Safe
+http://kunsthallewien.at,0,0.10474216811208203,Cannot determine,Safe,Safe,Safe
+http://slotinsight.de,0,0.10636460070074848,Cannot determine,Safe,Safe,Safe
+http://trafficnews.jp,0,0.1178193728942855,Cannot determine,Safe,Safe,Safe
+http://stkpro.org,0,0.18742593434589908,Cannot determine,Safe,Safe,Safe
+http://7kazik.top,0,0.2758609450416491,Cannot determine,Cannot determine,Safe,Safe
+http://zoofilia.us,0,0.10414654648927858,Cannot determine,Safe,Safe,Safe
+http://lehrmittelzentrale.ch,0,0.09407560860243297,Safe,Safe,Safe,Safe
+http://wfxs.tw,0,0.10933834166656442,Cannot determine,Safe,Safe,Safe
+http://glassdoor.com.au,0,0.004116029723043785,Safe,Safe,Safe,Safe
+http://recettes.qc.ca,0,0.0019340553414026525,Safe,Safe,Safe,Safe
+http://nemotech.ru,0,0.11125465627765052,Cannot determine,Safe,Safe,Safe
+http://consumercellular.com,0,0.17666156175622286,Cannot determine,Safe,Safe,Safe
+http://lineauno.pe,0,0.10414654648927858,Cannot determine,Safe,Safe,Safe
+http://888scoreonline.net,0,0.5669206419637007,Cannot determine,Cannot determine,Cannot determine,Cannot determine
+http://bitget.fit,0,0.17104736469313045,Cannot determine,Safe,Safe,Safe
+http://sunagro.gob.ve,0,0.004913137656245643,Safe,Safe,Safe,Safe
+http://modlily.com,0,0.18122797553447154,Cannot determine,Safe,Safe,Safe
+http://airlinefan.com,0,0.19661480098530149,Cannot determine,Safe,Safe,Safe
+http://hosteur.com,0,0.2039512326179718,Cannot determine,Cannot determine,Safe,Safe
+http://laxd.com,0,0.21140178365572812,Cannot determine,Cannot determine,Safe,Safe
+http://prezentokracja.pl,0,0.10928174176467503,Cannot determine,Safe,Safe,Safe
+http://usatechfirst.com,0,0.2051923578393469,Cannot determine,Cannot determine,Safe,Safe
+http://timberfestival.org.uk,0,0.004435625744685833,Safe,Safe,Safe,Safe
+http://musubys.net,0,0.1923102549011287,Cannot determine,Safe,Safe,Safe
+http://uspoloassn.com,0,0.1813907698647782,Cannot determine,Safe,Safe,Safe
+http://ew.com,0,0.2264504961737074,Cannot determine,Cannot determine,Safe,Safe
+http://ritakafija.lv,0,0.10140233307094776,Cannot determine,Safe,Safe,Safe
+http://line-apps.com,0,0.26318220530619146,Cannot determine,Cannot determine,Safe,Safe
+http://gna.ch,0,0.1321327482479425,Cannot determine,Safe,Safe,Safe
+http://qiumibao.com,0,0.1867307672191788,Cannot determine,Safe,Safe,Safe
+http://findlaw.cn,0,0.10925289473212459,Cannot determine,Safe,Safe,Safe
+http://fuguohengxing589629.com,0,0.9341683721135894,Phishing,Phishing,Phishing,Phishing
+http://openhousepraha.cz,0,0.10474216811208203,Cannot determine,Safe,Safe,Safe
+http://proxytg.space,0,0.5245754554914636,Cannot determine,Cannot determine,Cannot determine,Cannot determine
+http://ysoplayable.com,0,0.19266045042511248,Cannot determine,Safe,Safe,Safe
+http://nresystems.com,0,0.18457738321503805,Cannot determine,Safe,Safe,Safe
+http://k5r6.com,0,0.33157846564331056,Cannot determine,Cannot determine,Cannot determine,Safe
+http://cheeky.com.ar,0,0.005099242751902363,Safe,Safe,Safe,Safe
+http://realestatebay.ca,0,0.09158388120543137,Safe,Safe,Safe,Safe
+http://home.blog,0,0.3346103462763838,Cannot determine,Cannot determine,Cannot determine,Safe
+http://lycantoons.com,0,0.18457738321503805,Cannot determine,Safe,Safe,Safe
+http://goalblueprint.com,0,0.21704256079580475,Cannot determine,Cannot determine,Safe,Safe
+http://chuden.jp,0,0.11695236896659289,Cannot determine,Safe,Safe,Safe
+http://podcast365.de,0,0.38012013799997196,Cannot determine,Cannot determine,Cannot determine,Safe
+http://ros.ie,0,0.1321327482479425,Cannot determine,Safe,Safe,Safe
+http://sufautomatico.gob.cl,0,0.0038980176100285417,Safe,Safe,Safe,Safe
+http://hyperliquid.xyz,0,0.2097261285079689,Cannot determine,Cannot determine,Safe,Safe
+http://fortect.com,0,0.18122797553447154,Cannot determine,Safe,Safe,Safe
+http://bokepcams.com,0,0.191856928839271,Cannot determine,Safe,Safe,Safe
+http://carmeloportal.com,0,0.17716846327269195,Cannot determine,Safe,Safe,Safe
+http://sargentlundy.com,0,0.22202116316004997,Cannot determine,Cannot determine,Safe,Safe
+http://projectcarmen.com,0,0.1840763725117338,Cannot determine,Safe,Safe,Safe
+http://valdarnopost.it,0,0.10903080025465689,Cannot determine,Safe,Safe,Safe
+http://amemv.com,0,0.17760194142566352,Cannot determine,Safe,Safe,Safe
+http://canon.jp,0,0.10734069755921892,Cannot determine,Safe,Safe,Safe
+http://grass.io,0,0.10734069755921892,Cannot determine,Safe,Safe,Safe
+http://trendir.com,0,0.2039512326179718,Cannot determine,Cannot determine,Safe,Safe
+http://wakatime.com,0,0.19705057026954384,Cannot determine,Safe,Safe,Safe
+http://rfihub.net,0,0.21349994821262105,Cannot determine,Cannot determine,Safe,Safe
+http://cfaz.net,0,0.21140178365572812,Cannot determine,Cannot determine,Safe,Safe
+http://quantum.com,0,0.1923102549011287,Cannot determine,Safe,Safe,Safe
+http://onepay.com,0,0.2001194465441564,Cannot determine,Cannot determine,Safe,Safe
+http://urbantvpn.online,0,0.6604364171284379,Cannot determine,Cannot determine,Cannot determine,Phishing
+http://emblstatic.net,0,0.19325216019634772,Cannot determine,Safe,Safe,Safe
+http://uprinv.com,0,0.21349994821262105,Cannot determine,Cannot determine,Safe,Safe
+http://apd.gov.sa,0,0.007154986441916869,Safe,Safe,Safe,Safe
+http://ssl-images-amazon.com,0,0.22892332356795916,Cannot determine,Cannot determine,Safe,Safe
+http://hostgator.cl,0,0.1068233018356236,Cannot determine,Safe,Safe,Safe
+http://flexdog.ro,0,0.10925289473212459,Cannot determine,Safe,Safe,Safe
+http://home.kpmg,0,0.3346103462763838,Cannot determine,Cannot determine,Cannot determine,Safe
+http://betfine24.com,0,0.4277458041918303,Cannot determine,Cannot determine,Cannot determine,Cannot determine
+http://neworleans.com,0,0.19661480098530149,Cannot determine,Safe,Safe,Safe
+http://prh234981075.com,0,0.979762468693408,Phishing,Phishing,Phishing,Phishing
+http://hicloud.com,0,0.1923102549011287,Cannot determine,Safe,Safe,Safe
+http://affilimate.io,0,0.09592012983580529,Safe,Safe,Safe,Safe
+http://renewandme.com,0,0.18457738321503805,Cannot determine,Safe,Safe,Safe
+http://forrester.com,0,0.17916362363263358,Cannot determine,Safe,Safe,Safe
+http://dropcatch.com,0,0.18830479665160596,Cannot determine,Safe,Safe,Safe
+http://kaizoku-jolly.com,0,0.22704296938491142,Cannot determine,Cannot determine,Safe,Safe
+http://portalsamorzadowy.pl,0,0.10177016408761728,Cannot determine,Safe,Safe,Safe
+http://proxies123.com,0,0.5739513511991313,Cannot determine,Cannot determine,Cannot determine,Cannot determine
+http://leonardo.de,0,0.09746527014423251,Safe,Safe,Safe,Safe
+http://ys7.com,0,0.2515906170048604,Cannot determine,Cannot determine,Safe,Safe
+http://smartadserver.com,0,0.1840763725117338,Cannot determine,Safe,Safe,Safe
+http://sportsdata.io,0,0.09795538711606007,Safe,Safe,Safe,Safe
+http://dowana.com.tw,0,0.004741142128315221,Safe,Safe,Safe,Safe
+http://french-stream.pink,0,0.39202400738701565,Cannot determine,Cannot determine,Cannot determine,Safe
+http://nic.cfd,0,0.19525660761686855,Cannot determine,Safe,Safe,Safe
+http://kff.org,0,0.19525660761686855,Cannot determine,Safe,Safe,Safe
+http://wic6k8ets.xyz,0,0.4429076428747005,Cannot determine,Cannot determine,Cannot determine,Cannot determine
+http://rscm.co.id,0,0.003666635291765328,Safe,Safe,Safe,Safe
+http://tvtropes.org,0,0.1867307672191788,Cannot determine,Safe,Safe,Safe
+http://education.gov.za,0,0.0047329242826601005,Safe,Safe,Safe,Safe
+http://samsungcloud.tv,0,0.11436296804145525,Cannot determine,Safe,Safe,Safe
+http://mangakoma.ac,0,0.08909886343297031,Safe,Safe,Safe,Safe
+http://clark.nv.us,0,0.0035385804332281924,Safe,Safe,Safe,Safe
+http://939bet34.com,0,0.7152172313940035,Cannot determine,Cannot determine,Phishing,Phishing
+http://coolacloud.com,0,0.16054397117477157,Cannot determine,Safe,Safe,Safe
+http://obozrevatel.com,0,0.1978440749310799,Cannot determine,Safe,Safe,Safe
+http://scba.gov.ar,0,0.006352083874079609,Safe,Safe,Safe,Safe
+http://247asiansex.com,0,0.5813148522661223,Cannot determine,Cannot determine,Cannot determine,Cannot determine
+http://bridalmusings.com,0,0.2091147967484005,Cannot determine,Cannot determine,Safe,Safe
+http://sezonlukdizi8.com,0,0.32345910774414627,Cannot determine,Cannot determine,Cannot determine,Safe
+http://pixiv.net,0,0.1967111629566445,Cannot determine,Safe,Safe,Safe
+http://odevypracovne.sk,0,0.11156801777272148,Cannot determine,Safe,Safe,Safe
+http://3nbf4.com,0,0.3601091160979653,Cannot determine,Cannot determine,Cannot determine,Safe
+http://ligtech.net.br,0,0.004913137656245643,Safe,Safe,Safe,Safe
+http://shreetirupaticourier.net,0,0.17405895529260185,Cannot determine,Safe,Safe,Safe
+http://asirom.ro,0,0.09919556312149547,Safe,Safe,Safe,Safe
+http://jiangxi.gov.cn,0,0.0045927509621144615,Safe,Safe,Safe,Safe
+http://kp.org,0,0.2264504961737074,Cannot determine,Cannot determine,Safe,Safe
+http://rip.ie,0,0.11647574569463219,Cannot determine,Safe,Safe,Safe
+http://purevpn-tools.com,0,0.23578408733176026,Cannot determine,Cannot determine,Safe,Safe
+http://driverscoreinsurance.be,0,0.09595173343818642,Safe,Safe,Safe,Safe
+http://intelligenceadx.com,0,0.19311205448755786,Cannot determine,Safe,Safe,Safe
+http://mailinblue.com,0,0.19661480098530149,Cannot determine,Safe,Safe,Safe
+http://reconsbd.com,0,0.19705057026954384,Cannot determine,Safe,Safe,Safe
+http://afropornleaks.com,0,0.19858157482170627,Cannot determine,Safe,Safe,Safe
+http://gvt2.com,0,0.265936882993377,Cannot determine,Cannot determine,Safe,Safe
+http://santafe.edu.ar,0,0.004477361335311156,Safe,Safe,Safe,Safe
+http://warrenaverett.com,0,0.18144230355994043,Cannot determine,Safe,Safe,Safe
+http://manageddatasolutions.com.au,0,0.0036105045263654773,Safe,Safe,Safe,Safe
+http://wco.tv,0,0.1321327482479425,Cannot determine,Safe,Safe,Safe
+http://axamatignonrestauration.fr,0,0.09647797079657698,Safe,Safe,Safe,Safe
+http://companies.ru,0,0.1204244435861923,Cannot determine,Safe,Safe,Safe
+http://rolnet.pl,0,0.10773953190220732,Cannot determine,Safe,Safe,Safe
+http://thesak.com,0,0.21349994821262105,Cannot determine,Cannot determine,Safe,Safe
+http://ipwho.is,0,0.10734069755921892,Cannot determine,Safe,Safe,Safe
+http://momondo.nl,0,0.08515402044012206,Safe,Safe,Safe,Safe
+http://dirpy.com,0,0.2115942316704438,Cannot determine,Cannot determine,Safe,Safe
+http://pornhwaz.com,0,0.20783979657307758,Cannot determine,Cannot determine,Safe,Safe
+http://ky.gov,0,0.2264504961737074,Cannot determine,Cannot determine,Safe,Safe
+http://archiexpo.fr,0,0.11343519120789584,Cannot determine,Safe,Safe,Safe
+http://wfolio.com,0,0.1828115475146501,Cannot determine,Safe,Safe,Safe
+http://2oe3t9d3fv.com,0,0.6795276379629606,Cannot determine,Cannot determine,Cannot determine,Phishing
+http://arduino.cc,0,0.10925289473212459,Cannot determine,Safe,Safe,Safe
+http://hanime.tv,0,0.11695236896659289,Cannot determine,Safe,Safe,Safe
+http://biddingowl.com,0,0.19661480098530149,Cannot determine,Safe,Safe,Safe
+http://gartenjournal.net,0,0.1840763725117338,Cannot determine,Safe,Safe,Safe
+http://admiralmarkets.com,0,0.1929760182694139,Cannot determine,Safe,Safe,Safe
+http://ameblo.jp,0,0.11695236896659289,Cannot determine,Safe,Safe,Safe
+http://superjob.ru,0,0.10414654648927858,Cannot determine,Safe,Safe,Safe
+http://csgoskins.gg,0,0.09043472410789986,Safe,Safe,Safe,Safe
+http://r42tag.com,0,0.38478862637441397,Cannot determine,Cannot determine,Cannot determine,Safe
+http://biccamera.com,0,0.17916362363263358,Cannot determine,Safe,Safe,Safe
+http://primeblackjackstation.com,0,0.19914908106966167,Cannot determine,Safe,Safe,Safe
+http://payrupya.in,0,0.09746527014423251,Safe,Safe,Safe,Safe
+http://getnews.jp,0,0.10925289473212459,Cannot determine,Safe,Safe,Safe
+http://drmbilisim.com,0,0.1813907698647782,Cannot determine,Safe,Safe,Safe
+http://geodema.network,0,0.7826473426696516,Cannot determine,Cannot determine,Phishing,Phishing
+http://intel.com,0,0.2115942316704438,Cannot determine,Cannot determine,Safe,Safe
+http://5h1pm3n7.com,0,0.6346674711658534,Cannot determine,Cannot determine,Cannot determine,Phishing
+http://like-video.com,0,0.23754040506810967,Cannot determine,Cannot determine,Safe,Safe
+http://fujitsugeneral.com,0,0.2204757593718791,Cannot determine,Cannot determine,Safe,Safe
+http://compasonline.com,0,0.18656612184555402,Cannot determine,Safe,Safe,Safe
+http://yenitelegramgruplari.com,0,0.19470886551758704,Cannot determine,Safe,Safe,Safe
+http://cookielaw.org,0,0.19783907733107778,Cannot determine,Safe,Safe,Safe
+http://wordtohtml.net,0,0.19325216019634772,Cannot determine,Safe,Safe,Safe
+http://ultradns2.com,0,0.32359487009293736,Cannot determine,Cannot determine,Cannot determine,Safe
+http://nextofwindows.com,0,0.19858157482170627,Cannot determine,Safe,Safe,Safe
+http://vitalfootball.co.uk,0,0.0018855388249790189,Safe,Safe,Safe,Safe
+http://rusknife.com,0,0.21910361278510523,Cannot determine,Cannot determine,Safe,Safe
+http://zenivize.com,0,0.1867307672191788,Cannot determine,Safe,Safe,Safe
+http://hbbys.com,0,0.1967111629566445,Cannot determine,Safe,Safe,Safe
+http://chosun.com,0,0.18742593434589908,Cannot determine,Safe,Safe,Safe
+http://oneelevendns.com,0,0.17203049546867566,Cannot determine,Safe,Safe,Safe
+http://glic.io,0,0.10933834166656442,Cannot determine,Safe,Safe,Safe
+http://sirviella.com,0,0.20154113720160075,Cannot determine,Cannot determine,Safe,Safe
+http://brusque.sc.gov.br,0,0.00011590140228028624,Safe,Safe,Safe,Safe
+http://art3.com.br,0,0.009493026736226578,Safe,Safe,Safe,Safe
+http://amsterdam.nl,0,0.1068233018356236,Cannot determine,Safe,Safe,Safe
+http://slack-edge.com,0,0.24857163779612026,Cannot determine,Cannot determine,Safe,Safe
+http://techdsp.ru,0,0.11752339376570742,Cannot determine,Safe,Safe,Safe
+http://cactus-telegram.site,0,0.35096483251196936,Cannot determine,Cannot determine,Cannot determine,Safe
+http://gitbook.com,0,0.1880621594913708,Cannot determine,Safe,Safe,Safe
+http://cnbcindonesia.com,0,0.18144230355994043,Cannot determine,Safe,Safe,Safe
+http://pokefarm.com,0,0.19705057026954384,Cannot determine,Safe,Safe,Safe
+http://porn300.com,0,0.4783146698536705,Cannot determine,Cannot determine,Cannot determine,Cannot determine
+http://grammarly.com,0,0.17916362363263358,Cannot determine,Safe,Safe,Safe
+http://solimut.fr,0,0.11752339376570742,Cannot determine,Safe,Safe,Safe
+http://hstgr.net,0,0.1967111629566445,Cannot determine,Safe,Safe,Safe
+http://eamus.jp,0,0.11786204840828833,Cannot determine,Safe,Safe,Safe
+http://surplusstore.co.uk,0,0.0018518915184463018,Safe,Safe,Safe,Safe
+http://urldefense.com,0,0.20226793393191275,Cannot determine,Cannot determine,Safe,Safe
+http://vpko7t.com,0,0.2758609450416491,Cannot determine,Cannot determine,Safe,Safe
+http://drecom.jp,0,0.11695236896659289,Cannot determine,Safe,Safe,Safe
+http://tigrinho.io,0,0.09505030235063498,Safe,Safe,Safe,Safe
+http://wiweb.ru,0,0.10734069755921892,Cannot determine,Safe,Safe,Safe
+http://totaldrive.com,0,0.20576039864892962,Cannot determine,Cannot determine,Safe,Safe
+http://516bet2.com,0,0.6160734893751807,Cannot determine,Cannot determine,Cannot determine,Phishing
+http://aa-p.ru,0,0.2853527958765086,Cannot determine,Cannot determine,Safe,Safe
+http://pilotodyssey.com,0,0.1942200530380039,Cannot determine,Safe,Safe,Safe
+http://mail.az,0,0.10933834166656442,Cannot determine,Safe,Safe,Safe
+http://usabilla.com,0,0.19705057026954384,Cannot determine,Safe,Safe,Safe
+http://wesh.com,0,0.21140178365572812,Cannot determine,Cannot determine,Safe,Safe
+http://vkuserphoto.ru,0,0.10636460070074848,Cannot determine,Safe,Safe,Safe
+http://heytapmobile.com,0,0.2051923578393469,Cannot determine,Cannot determine,Safe,Safe
+http://heybars.co.uk,0,0.0029976906180464572,Safe,Safe,Safe,Safe
+http://mcallihan.com,0,0.18256813222182644,Cannot determine,Safe,Safe,Safe
+http://cobasam.com,0,0.17069437626054698,Cannot determine,Safe,Safe,Safe
+http://gn.gov.ie,0,0.008434597996157492,Safe,Safe,Safe,Safe
+http://possucasino-suomi.com,0,0.1861029281606891,Cannot determine,Safe,Safe,Safe
+http://mycontactcenter.net,0,0.16382023027581444,Cannot determine,Safe,Safe,Safe
+http://camfit.co.kr,0,0.002970266231231923,Safe,Safe,Safe,Safe
+http://eonline.com,0,0.18122797553447154,Cannot determine,Safe,Safe,Safe
+http://e-tumo.jp,0,0.21835523908097823,Cannot determine,Cannot determine,Safe,Safe
+http://brightcovecdn.com,0,0.2061840520303724,Cannot determine,Cannot determine,Safe,Safe
+http://tribridge-amplifyhr.com,0,0.23215786483058087,Cannot determine,Cannot determine,Safe,Safe
+http://tinderops.net,0,0.191856928839271,Cannot determine,Safe,Safe,Safe
+http://mbdk.dk,0,0.09800933229179054,Safe,Safe,Safe,Safe
+http://wetransfer.com,0,0.20576039864892962,Cannot determine,Cannot determine,Safe,Safe
+http://lilo.org,0,0.17872039460641256,Cannot determine,Safe,Safe,Safe
+http://x333.today,0,0.7345671645076622,Cannot determine,Cannot determine,Phishing,Phishing
+http://frankfurt-airport.com,0,0.21125800688174354,Cannot determine,Cannot determine,Safe,Safe
+http://www.gov.uk,0,0.0062740033738962865,Safe,Safe,Safe,Safe
+http://kimdental.vn,0,0.11343519120789584,Cannot determine,Safe,Safe,Safe
+http://egov.phutho.vn,0,0.44387085781474506,Cannot determine,Cannot determine,Cannot determine,Cannot determine
+http://onlinefriday.vn,0,0.10707934891805031,Cannot determine,Safe,Safe,Safe
+http://ufotech.com.vn,0,0.004913137656245643,Safe,Safe,Safe,Safe
+http://benhvienkhuvucthuduc.vn,0,0.09247863941148983,Safe,Safe,Safe,Safe
+http://bfcplatform.vn,0,0.1178193728942855,Cannot determine,Safe,Safe,Safe
+http://trust.vn,0,0.10734069755921892,Cannot determine,Safe,Safe,Safe
+http://thegoodland.vn,0,0.10636460070074848,Cannot determine,Safe,Safe,Safe
+http://tailieuonthi.edu.vn,0,0.0038179055792580212,Safe,Safe,Safe,Safe
+http://metruyenchu.com.vn,0,0.004028769964925302,Safe,Safe,Safe,Safe
+http://dangky3gmobifone.vn,0,0.1912471317587254,Cannot determine,Safe,Safe,Safe
+http://2sao.vn,0,0.14173727588043994,Cannot determine,Safe,Safe,Safe
+http://tcbs.com.vn,0,0.006352083874079609,Safe,Safe,Safe,Safe
+http://kinghub.vn,0,0.10925289473212459,Cannot determine,Safe,Safe,Safe
+http://nguyencongpc.vn,0,0.09440422360253865,Safe,Safe,Safe,Safe
+http://jordan1.vn,0,0.15633826253134273,Cannot determine,Safe,Safe,Safe
+http://zingmp3.vn,0,0.15633826253134273,Cannot determine,Safe,Safe,Safe
+http://watchstore.vn,0,0.11564525052691149,Cannot determine,Safe,Safe,Safe
+http://glammie.vn,0,0.10925289473212459,Cannot determine,Safe,Safe,Safe
+http://dhktyduocdn.edu.vn,0,0.0038244920412988273,Safe,Safe,Safe,Safe
+http://pnt.edu.vn,0,0.007154986441916869,Safe,Safe,Safe,Safe
+http://haui.edu.vn,0,0.006352083874079609,Safe,Safe,Safe,Safe
+http://hou.edu.vn,0,0.007154986441916869,Safe,Safe,Safe,Safe
+http://samcenter.vn,0,0.1068233018356236,Cannot determine,Safe,Safe,Safe
+http://tripmap.vn,0,0.10925289473212459,Cannot determine,Safe,Safe,Safe
+http://vinvoice.vn,0,0.08892421567589837,Safe,Safe,Safe,Safe
+http://downloadvideo.vn,0,0.09420219734671798,Safe,Safe,Safe,Safe
+http://dmec.vn,0,0.12181023279526822,Cannot determine,Safe,Safe,Safe
+http://surfacecity.vn,0,0.1178193728942855,Cannot determine,Safe,Safe,Safe
+http://giaotrinh.edu.vn,0,0.0047329242826601005,Safe,Safe,Safe,Safe
+http://baodatviet.vn,0,0.10354775872912787,Cannot determine,Safe,Safe,Safe
+http://quaythumt.vn,0,0.1068233018356236,Cannot determine,Safe,Safe,Safe
+http://baobinhduong.vn,0,0.10206687119016566,Cannot determine,Safe,Safe,Safe
+http://donthuocquocgia.vn,0,0.1057850625774464,Cannot determine,Safe,Safe,Safe
+http://juno.vn,0,0.10933834166656442,Cannot determine,Safe,Safe,Safe
+http://saoa.com.vn,0,0.005825517657363982,Safe,Safe,Safe,Safe
+http://hoclaixehcm.vn,0,0.11195548640415047,Cannot determine,Safe,Safe,Safe
+http://scsc.vn,0,0.09800933229179054,Safe,Safe,Safe,Safe
+http://baolamdong.vn,0,0.10354775872912787,Cannot determine,Safe,Safe,Safe
+http://vietnammoi.vn,0,0.09795538711606007,Safe,Safe,Safe,Safe
+http://shopduythien.vn,0,0.11436296804145525,Cannot determine,Safe,Safe,Safe
+http://3ts.vn,0,0.13492663127650206,Cannot determine,Safe,Safe,Safe
+http://cafebiz.vn,0,0.11752339376570742,Cannot determine,Safe,Safe,Safe
+http://vietnamlawmagazine.vn,0,0.09533524307330334,Safe,Safe,Safe,Safe
+http://hpmu.edu.vn,0,0.006352083874079609,Safe,Safe,Safe,Safe
+http://hotcourses.vn,0,0.10944035551151486,Cannot determine,Safe,Safe,Safe
+http://dubaothoitiet.edu.vn,0,0.003719844803810438,Safe,Safe,Safe,Safe
+http://energycity.vn,0,0.10354775872912787,Cannot determine,Safe,Safe,Safe
+http://hnx.vn,0,0.11647574569463219,Cannot determine,Safe,Safe,Safe
+http://quaythuocla.com.vn,0,0.004244082871524976,Safe,Safe,Safe,Safe
+http://alokiddy.com.vn,0,0.004797510438713667,Safe,Safe,Safe,Safe
+http://finearts.vn,0,0.11125465627765052,Cannot determine,Safe,Safe,Safe
+http://mattran.vn,0,0.09430446665063201,Safe,Safe,Safe,Safe
+http://pipicase.vn,0,0.10414654648927858,Cannot determine,Safe,Safe,Safe
+http://ttcenter.com.vn,0,0.0038811711305186797,Safe,Safe,Safe,Safe
+http://hocmai.vn,0,0.11695236896659289,Cannot determine,Safe,Safe,Safe
+http://cpc.vn,0,0.11647574569463219,Cannot determine,Safe,Safe,Safe
+http://yhn.edu.vn,0,0.007154986441916869,Safe,Safe,Safe,Safe
+http://arthurfigurereal.vn,0,0.10188377355895704,Cannot determine,Safe,Safe,Safe
+http://kilala.vn,0,0.09919556312149547,Safe,Safe,Safe,Safe
+http://onlineairticket.vn,0,0.1000710404669649,Cannot determine,Safe,Safe,Safe
+http://qlgd.edu.vn,0,0.006352083874079609,Safe,Safe,Safe,Safe
+http://hongduongpho.vn,0,0.09102962872244363,Safe,Safe,Safe,Safe
+http://yadea.com.vn,0,0.005830006214045384,Safe,Safe,Safe,Safe
+http://fazwaz.vn,0,0.09919556312149547,Safe,Safe,Safe,Safe
+http://flashstudy.vn,0,0.11564525052691149,Cannot determine,Safe,Safe,Safe
+http://clue.edu.vn,0,0.005825517657363982,Safe,Safe,Safe,Safe
+http://thuviennhadat.vn,0,0.0958243867606567,Safe,Safe,Safe,Safe
+http://dnse.com.vn,0,0.006352083874079609,Safe,Safe,Safe,Safe
+http://myleague.vn,0,0.11125465627765052,Cannot determine,Safe,Safe,Safe
+http://no1computer.vn,0,0.17802363271822252,Cannot determine,Safe,Safe,Safe
+http://langson.edu.vn,0,0.004789649934120005,Safe,Safe,Safe,Safe
+http://svexpress.vn,0,0.09252943745012875,Safe,Safe,Safe,Safe
+http://blancavungtau.net.vn,0,0.003387833624836479,Safe,Safe,Safe,Safe
+http://bathandbodyworks.vn,0,0.1099928845158298,Cannot determine,Safe,Safe,Safe
+http://daibieunhandan.vn,0,0.09069310354580369,Safe,Safe,Safe,Safe
+http://huengaynay.vn,0,0.09592012983580529,Safe,Safe,Safe,Safe
+http://soowonbbq.com.vn,0,0.003742226403440029,Safe,Safe,Safe,Safe
+http://thcsxuantan.edu.vn,0,0.0039504011608060404,Safe,Safe,Safe,Safe
+http://mobigames.vn,0,0.11343519120789584,Cannot determine,Safe,Safe,Safe
+http://fcam.vn,0,0.12181023279526822,Cannot determine,Safe,Safe,Safe
+http://vietcap.com.vn,0,0.004913137656245643,Safe,Safe,Safe,Safe
+http://thanhnienviet.vn,0,0.08508496852505905,Safe,Safe,Safe,Safe
+http://didongthongminh.vn,0,0.09137984515707819,Safe,Safe,Safe,Safe
+http://nabit.vn,0,0.10734069755921892,Cannot determine,Safe,Safe,Safe
+http://vnptbacgiang.com.vn,0,0.0038179055792580212,Safe,Safe,Safe,Safe
+http://benhvienphuongdong.vn,0,0.09391015357241515,Safe,Safe,Safe,Safe
+http://baoquangnam.vn,0,0.09718394214006154,Safe,Safe,Safe,Safe
+http://phatsuonline.vn,0,0.11232243403463804,Cannot determine,Safe,Safe,Safe
+http://xsmb.vn,0,0.12181023279526822,Cannot determine,Safe,Safe,Safe
+http://maisononline.vn,0,0.09440422360253865,Safe,Safe,Safe,Safe
+http://sieuthithanhdo.vn,0,0.10307526850550881,Cannot determine,Safe,Safe,Safe
+http://liningbadminton.vn,0,0.09445864985529255,Safe,Safe,Safe,Safe
+http://dkt.com.vn,0,0.007870743494860393,Safe,Safe,Safe,Safe
+http://link.gov.vn,0,0.005825517657363982,Safe,Safe,Safe,Safe
+http://incom.vn,0,0.10734069755921892,Cannot determine,Safe,Safe,Safe
+http://benhvien108.vn,0,0.3563799508770032,Cannot determine,Cannot determine,Cannot determine,Safe
+http://vcci.com.vn,0,0.005170894712827536,Safe,Safe,Safe,Safe
+http://hpu.edu.vn,0,0.007154986441916869,Safe,Safe,Safe,Safe
+http://mic.vn,0,0.1321327482479425,Cannot determine,Safe,Safe,Safe
+http://ou.edu.vn,0,0.008434597996157492,Safe,Safe,Safe,Safe
+http://twinkl.com.vn,0,0.0054844988556790935,Safe,Safe,Safe,Safe
+http://rmit.edu.vn,0,0.0069261594642146375,Safe,Safe,Safe,Safe
+http://hahatruyen.com.vn,0,0.004453764050938276,Safe,Safe,Safe,Safe
+http://sxmb.com.vn,0,0.006352083874079609,Safe,Safe,Safe,Safe
+http://etax.net.vn,0,0.005342580472465579,Safe,Safe,Safe,Safe
+http://tmu.edu.vn,0,0.007154986441916869,Safe,Safe,Safe,Safe
+http://phomuaban.vn,0,0.1068233018356236,Cannot determine,Safe,Safe,Safe
+http://galaxycine.vn,0,0.10944035551151486,Cannot determine,Safe,Safe,Safe
+http://9pay.vn,0,0.14173727588043994,Cannot determine,Safe,Safe,Safe
+http://simtiengiang.vn,0,0.0955255206365045,Safe,Safe,Safe,Safe
+http://eduhome.com.vn,0,0.0045927509621144615,Safe,Safe,Safe,Safe
+http://medpro.vn,0,0.11695236896659289,Cannot determine,Safe,Safe,Safe
+http://websosanh.vn,0,0.1068233018356236,Cannot determine,Safe,Safe,Safe
+http://woodsland.com.vn,0,0.004116029723043785,Safe,Safe,Safe,Safe
+http://motoring.vn,0,0.10414654648927858,Cannot determine,Safe,Safe,Safe
+http://vieclam24h.vn,0,0.26887841652050226,Cannot determine,Cannot determine,Safe,Safe
+http://vpf.vn,0,0.11647574569463219,Cannot determine,Safe,Safe,Safe
+http://napthevui.vn,0,0.1068233018356236,Cannot determine,Safe,Safe,Safe
+http://oreka.vn,0,0.11786204840828833,Cannot determine,Safe,Safe,Safe
+http://garena.vn,0,0.09919556312149547,Safe,Safe,Safe,Safe
+http://subiz.com.vn,0,0.006310033289579409,Safe,Safe,Safe,Safe
+http://evolus.vn,0,0.10773953190220732,Cannot determine,Safe,Safe,Safe
+http://fpt.vn,0,0.1321327482479425,Cannot determine,Safe,Safe,Safe
+http://eparking.vn,0,0.11125465627765052,Cannot determine,Safe,Safe,Safe
+http://giaothongvantaitphcm.edu.vn,0,0.0038781233398351156,Safe,Safe,Safe,Safe
+http://reatimes.vn,0,0.11125465627765052,Cannot determine,Safe,Safe,Safe
+http://vpbanks.com.vn,0,0.004913137656245643,Safe,Safe,Safe,Safe
+http://skyhotel.vn,0,0.11880941819264391,Cannot determine,Safe,Safe,Safe
+http://empire.edu.vn,0,0.004960994846385858,Safe,Safe,Safe,Safe
+http://intel.vn,0,0.10734069755921892,Cannot determine,Safe,Safe,Safe
+http://dvd.vn,0,0.10242696461980359,Cannot determine,Safe,Safe,Safe
+http://trong2k8shop.vn,0,0.28377683048246705,Cannot determine,Cannot determine,Safe,Safe
+http://hoathienphu.com.vn,0,0.004161480725248894,Safe,Safe,Safe,Safe
+http://online.gov.vn,0,0.004288863085231174,Safe,Safe,Safe,Safe
+http://luhanhvietnam.com.vn,0,0.0038980176100285417,Safe,Safe,Safe,Safe
+http://vietteltelecom.vn,0,0.09069310354580369,Safe,Safe,Safe,Safe
+http://yamaha-motor.com.vn,0,0.004806693289254285,Safe,Safe,Safe,Safe
+http://hanoitimes.vn,0,0.10944035551151486,Cannot determine,Safe,Safe,Safe
+http://vimico.vn,0,0.09919556312149547,Safe,Safe,Safe,Safe
+http://hongngochospital.vn,0,0.10284659113110285,Cannot determine,Safe,Safe,Safe
+http://pecschool.edu.vn,0,0.004462824124720272,Safe,Safe,Safe,Safe
+http://benhviennhitrunguong.gov.vn,0,0.003215215615328884,Safe,Safe,Safe,Safe
+http://chuanmen.edu.vn,0,0.00413239245031153,Safe,Safe,Safe,Safe
+http://cloudify.ai.vn,0,0.4070591372797449,Cannot determine,Cannot determine,Cannot determine,Cannot determine
+http://pti.com.vn,0,0.007870743494860393,Safe,Safe,Safe,Safe
+http://fbshop.vn,0,0.11695236896659289,Cannot determine,Safe,Safe,Safe
+http://laodong.com.vn,0,0.004477361335311156,Safe,Safe,Safe,Safe
+http://midesk.vn,0,0.11695236896659289,Cannot determine,Safe,Safe,Safe
+http://kqxsmn.com.vn,0,0.005099242751902363,Safe,Safe,Safe,Safe
+http://hsx.vn,0,0.1321327482479425,Cannot determine,Safe,Safe,Safe
+http://saigonco-op.vn,0,0.13463854844923392,Cannot determine,Safe,Safe,Safe
+http://kingsport.vn,0,0.11343519120789584,Cannot determine,Safe,Safe,Safe
+http://suzuki.com.vn,0,0.0054844988556790935,Safe,Safe,Safe,Safe
+http://michelin.vn,0,0.10414654648927858,Cannot determine,Safe,Safe,Safe
+http://go.vn,0,0.1565588468878847,Cannot determine,Safe,Safe,Safe
+http://newviet.vn,0,0.09430446665063201,Safe,Safe,Safe,Safe
+http://fptplay.vn,0,0.10925289473212459,Cannot determine,Safe,Safe,Safe
+http://mobifone.vn,0,0.10414654648927858,Cannot determine,Safe,Safe,Safe
+http://apusmedia.vn,0,0.11343519120789584,Cannot determine,Safe,Safe,Safe
+http://fptproducts.vn,0,0.11195548640415047,Cannot determine,Safe,Safe,Safe
+http://nagakawa.com.vn,0,0.003974130438154801,Safe,Safe,Safe,Safe
+http://viettelpost.com.vn,0,0.0039504011608060404,Safe,Safe,Safe,Safe
+http://vinhomesreal.vn,0,0.10903080025465689,Cannot determine,Safe,Safe,Safe
+http://ueb.edu.vn,0,0.006504050462781804,Safe,Safe,Safe,Safe
+http://tiengtrungthuonghai.vn,0,0.0937642169362239,Safe,Safe,Safe,Safe
+http://momoapp.vn,0,0.09430446665063201,Safe,Safe,Safe,Safe
+http://nxbgd.vn,0,0.10734069755921892,Cannot determine,Safe,Safe,Safe
+http://maxxsport.com.vn,0,0.004462824124720272,Safe,Safe,Safe,Safe
+http://doisongphapluat.com.vn,0,0.0042686962426618565,Safe,Safe,Safe,Safe
+http://mediacdn.vn,0,0.10414654648927858,Cannot determine,Safe,Safe,Safe
+http://anhp.vn,0,0.10933834166656442,Cannot determine,Safe,Safe,Safe
+http://vizi.vn,0,0.09800933229179054,Safe,Safe,Safe,Safe
+http://kevesko.vn,0,0.09430446665063201,Safe,Safe,Safe,Safe
+http://nutifood.com.vn,0,0.004400021408409859,Safe,Safe,Safe,Safe
+http://bds68.com.vn,0,0.015337897203108871,Safe,Safe,Safe,Safe
+http://wonder.vn,0,0.10773953190220732,Cannot determine,Safe,Safe,Safe
+http://tinphatgroup.vn,0,0.10903080025465689,Cannot determine,Safe,Safe,Safe
+http://supersports.com.vn,0,0.0039504011608060404,Safe,Safe,Safe,Safe
+http://roblox.vn,0,0.10773953190220732,Cannot determine,Safe,Safe,Safe
+http://benhvienthucuc.vn,0,0.09465372651026423,Safe,Safe,Safe,Safe
+http://csdl.edu.vn,0,0.006352083874079609,Safe,Safe,Safe,Safe
+http://muavangbac.vn,0,0.09592012983580529,Safe,Safe,Safe,Safe
+http://baotayninh.vn,0,0.10140233307094776,Cannot determine,Safe,Safe,Safe
+http://aigato.vn,0,0.10773953190220732,Cannot determine,Safe,Safe,Safe
+http://tinphat24h.com.vn,0,0.01413896324385098,Safe,Safe,Safe,Safe
+http://vnptsoftware.vn,0,0.10903080025465689,Cannot determine,Safe,Safe,Safe
+http://conduct.edu.vn,0,0.004293377081163344,Safe,Safe,Safe,Safe
+http://thuvienphapluat.vn,0,0.09908527792732191,Safe,Safe,Safe,Safe
+http://cophieu68.vn,0,0.26702375207741996,Cannot determine,Cannot determine,Safe,Safe
+http://monkey.edu.vn,0,0.005099242751902363,Safe,Safe,Safe,Safe
+http://vnreview.vn,0,0.08892421567589837,Safe,Safe,Safe,Safe
+http://tracuudiemthi.edu.vn,0,0.0038980176100285417,Safe,Safe,Safe,Safe
+http://boitinhyeu.vn,0,0.10944035551151486,Cannot determine,Safe,Safe,Safe
+http://nhipsongkinhdoanh.vn,0,0.09308655085925877,Safe,Safe,Safe,Safe
+http://myclip.vn,0,0.11695236896659289,Cannot determine,Safe,Safe,Safe
+http://funix.edu.vn,0,0.005386521682900217,Safe,Safe,Safe,Safe
+http://url.com.vn,0,0.007870743494860393,Safe,Safe,Safe,Safe
+http://zalopay.com.vn,0,0.004913137656245643,Safe,Safe,Safe,Safe
+http://tayninh.edu.vn,0,0.004789649934120005,Safe,Safe,Safe,Safe
+http://truyenqq.com.vn,0,0.004797510438713667,Safe,Safe,Safe,Safe
+http://misa.com.vn,0,0.006352083874079609,Safe,Safe,Safe,Safe
+http://sddc.gov.vn,0,0.005825517657363982,Safe,Safe,Safe,Safe
+http://gameasy.vn,0,0.10925289473212459,Cannot determine,Safe,Safe,Safe
+http://amcdn.vn,0,0.10734069755921892,Cannot determine,Safe,Safe,Safe
+http://zix.vn,0,0.1321327482479425,Cannot determine,Safe,Safe,Safe
+http://hueuni.edu.vn,0,0.004288863085231174,Safe,Safe,Safe,Safe
+http://bmw.vn,0,0.1321327482479425,Cannot determine,Safe,Safe,Safe
+http://isacombank.com.vn,0,0.00398833169281684,Safe,Safe,Safe,Safe
+http://hoalac.com.vn,0,0.004741142128315221,Safe,Safe,Safe,Safe
+http://yellowpages.com.vn,0,0.004471025706914643,Safe,Safe,Safe,Safe
+http://hc.com.vn,0,0.008434597996157492,Safe,Safe,Safe,Safe
+http://aiservice.vn,0,0.10057354194796186,Cannot determine,Safe,Safe,Safe
+http://lamthaocosmetics.vn,0,0.10586575946254338,Cannot determine,Safe,Safe,Safe
+http://viac.vn,0,0.10933834166656442,Cannot determine,Safe,Safe,Safe
+http://vngdns.vn,0,0.08845553289013604,Safe,Safe,Safe,Safe
+http://onlivetv.vn,0,0.09505030235063498,Safe,Safe,Safe,Safe
+http://viettel.com.vn,0,0.0045927509621144615,Safe,Safe,Safe,Safe
+http://bookingcare.vn,0,0.11195548640415047,Cannot determine,Safe,Safe,Safe
+http://doseco.vn,0,0.10773953190220732,Cannot determine,Safe,Safe,Safe
+http://hmu.edu.vn,0,0.007154986441916869,Safe,Safe,Safe,Safe
+http://learns.edu.vn,0,0.005099242751902363,Safe,Safe,Safe,Safe
+http://hasaki.vn,0,0.10773953190220732,Cannot determine,Safe,Safe,Safe
+http://hocluat.vn,0,0.11752339376570742,Cannot determine,Safe,Safe,Safe
+http://quaythumn.vn,0,0.1068233018356236,Cannot determine,Safe,Safe,Safe
+http://cyberlogitec.com.vn,0,0.004213394943764718,Safe,Safe,Safe,Safe
+http://isa.com.vn,0,0.007870743494860393,Safe,Safe,Safe,Safe
+http://vietnamairport.vn,0,0.10038047596424364,Cannot determine,Safe,Safe,Safe
+http://folk-form.vn,0,0.15179316658588612,Cannot determine,Safe,Safe,Safe
+http://baa.vn,0,0.11647574569463219,Cannot determine,Safe,Safe,Safe
+http://ismart.edu.vn,0,0.005898948839122123,Safe,Safe,Safe,Safe
+http://chothuoc247.vn,0,0.3745601108449692,Cannot determine,Cannot determine,Cannot determine,Safe
+http://vietnamfinance.vn,0,0.09216897996038544,Safe,Safe,Safe,Safe
+http://eva.vn,0,0.11647574569463219,Cannot determine,Safe,Safe,Safe
+http://tuoitrethudo.vn,0,0.10206687119016566,Cannot determine,Safe,Safe,Safe
+http://uel.edu.vn,0,0.006504050462781804,Safe,Safe,Safe,Safe
+http://behocvui.vn,0,0.11125465627765052,Cannot determine,Safe,Safe,Safe
+http://vintrans.com.vn,0,0.004400021408409859,Safe,Safe,Safe,Safe
+http://abei.gov.vn,0,0.006352083874079609,Safe,Safe,Safe,Safe
+http://invert.vn,0,0.09919556312149547,Safe,Safe,Safe,Safe
+http://kiemlinhcmn.vn,0,0.09909270150848142,Safe,Safe,Safe,Safe
+http://mnhoatien1-hoavang.edu.vn,0,0.008461430171357434,Safe,Safe,Safe,Safe
+http://thachban.com.vn,0,0.004231423450358253,Safe,Safe,Safe,Safe
+http://powernet.vn,0,0.10414654648927858,Cannot determine,Safe,Safe,Safe
+http://mattran.org.vn,0,0.004293377081163344,Safe,Safe,Safe,Safe
+http://aiti.edu.vn,0,0.006352083874079609,Safe,Safe,Safe,Safe
+http://gosu.vn,0,0.12181023279526822,Cannot determine,Safe,Safe,Safe
+http://webketoan.vn,0,0.1068233018356236,Cannot determine,Safe,Safe,Safe
+http://qlhd.vn,0,0.12181023279526822,Cannot determine,Safe,Safe,Safe
+http://vnpaycloud.vn,0,0.10944035551151486,Cannot determine,Safe,Safe,Safe
+http://orchard.vn,0,0.10925289473212459,Cannot determine,Safe,Safe,Safe
+http://incall.vn,0,0.09919556312149547,Safe,Safe,Safe,Safe
+http://thuocgiaphuc.vn,0,0.10903080025465689,Cannot determine,Safe,Safe,Safe
+http://chuky.vn,0,0.11786204840828833,Cannot determine,Safe,Safe,Safe
+http://gialai.org.vn,0,0.004741142128315221,Safe,Safe,Safe,Safe
+http://kcb.vn,0,0.1321327482479425,Cannot determine,Safe,Safe,Safe
+http://shoplg.vn,0,0.11695236896659289,Cannot determine,Safe,Safe,Safe
+http://komo.vn,0,0.10933834166656442,Cannot determine,Safe,Safe,Safe
+http://techspot.vn,0,0.11125465627765052,Cannot determine,Safe,Safe,Safe
+http://dns-servers.vn,0,0.11482318563729953,Cannot determine,Safe,Safe,Safe
+http://edugames.vn,0,0.11125465627765052,Cannot determine,Safe,Safe,Safe
+http://vjshop.vn,0,0.10773953190220732,Cannot determine,Safe,Safe,Safe
+http://cms.id.vn,0,0.5217599553596166,Cannot determine,Cannot determine,Cannot determine,Cannot determine
+http://megadns.vn,0,0.10925289473212459,Cannot determine,Safe,Safe,Safe
+http://smilegroup.vn,0,0.12217438343260552,Cannot determine,Safe,Safe,Safe
+http://cartuning.edu.vn,0,0.004364964309696469,Safe,Safe,Safe,Safe
+http://hoasengroup.vn,0,0.11195548640415047,Cannot determine,Safe,Safe,Safe
+http://thegioivan.vn,0,0.10354775872912787,Cannot determine,Safe,Safe,Safe
+http://noithatnamcuong.vn,0,0.09908527792732191,Safe,Safe,Safe,Safe
+http://venuscinema.vn,0,0.09909270150848142,Safe,Safe,Safe,Safe
+http://acbs.com.vn,0,0.006352083874079609,Safe,Safe,Safe,Safe
+http://dtu.edu.vn,0,0.006504050462781804,Safe,Safe,Safe,Safe
+http://tthgroup.vn,0,0.11125465627765052,Cannot determine,Safe,Safe,Safe
+http://adsun.vn,0,0.10734069755921892,Cannot determine,Safe,Safe,Safe
+http://mobilecity.vn,0,0.11564525052691149,Cannot determine,Safe,Safe,Safe
+http://baodautu.vn,0,0.10414654648927858,Cannot determine,Safe,Safe,Safe
+http://sedanviet.vn,0,0.10057354194796186,Cannot determine,Safe,Safe,Safe
+http://scotsenglish.edu.vn,0,0.004213394943764718,Safe,Safe,Safe,Safe
+http://viettelmedia.vn,0,0.09727711420756009,Safe,Safe,Safe,Safe
+http://thvl.vn,0,0.10933834166656442,Cannot determine,Safe,Safe,Safe
+http://dembuon.vn,0,0.10925289473212459,Cannot determine,Safe,Safe,Safe
+http://vegacdn.vn,0,0.10152204189945296,Cannot determine,Safe,Safe,Safe
+http://rubikonline.vn,0,0.10432334024669453,Cannot determine,Safe,Safe,Safe
+http://wit.id.vn,0,0.4991973523070535,Cannot determine,Cannot determine,Cannot determine,Cannot determine
+http://kinhtechungkhoan.vn,0,0.10041772433735645,Cannot determine,Safe,Safe,Safe
+http://onemall.vn,0,0.10152204189945296,Cannot determine,Safe,Safe,Safe
+http://cafa.vn,0,0.10933834166656442,Cannot determine,Safe,Safe,Safe
+http://hvshop.vn,0,0.09919556312149547,Safe,Safe,Safe,Safe
+http://mocha.com.vn,0,0.0049768274676290575,Safe,Safe,Safe,Safe
+http://kthcm.edu.vn,0,0.006310033289579409,Safe,Safe,Safe,Safe
+http://hvpnvn.edu.vn,0,0.004172683158963451,Safe,Safe,Safe,Safe
+http://storedemo.vn,0,0.1068233018356236,Cannot determine,Safe,Safe,Safe
+http://mservice.com.vn,0,0.004231423450358253,Safe,Safe,Safe,Safe
+http://mouser.vn,0,0.11695236896659289,Cannot determine,Safe,Safe,Safe
+http://dailyinox.vn,0,0.1068233018356236,Cannot determine,Safe,Safe,Safe
+http://vnptpay.vn,0,0.09430446665063201,Safe,Safe,Safe,Safe
+http://nguoiduatin.vn,0,0.09909270150848142,Safe,Safe,Safe,Safe
+http://luyenthi24.edu.vn,0,0.01413896324385098,Safe,Safe,Safe,Safe
+http://ktkt.edu.vn,0,0.005825517657363982,Safe,Safe,Safe,Safe
+http://genhosting.vn,0,0.10140233307094776,Cannot determine,Safe,Safe,Safe
+http://vitadairy.vn,0,0.10057354194796186,Cannot determine,Safe,Safe,Safe
+http://violympic.vn,0,0.1068233018356236,Cannot determine,Safe,Safe,Safe
+http://stu.edu.vn,0,0.007154986441916869,Safe,Safe,Safe,Safe
+http://msinvoice.vn,0,0.10057354194796186,Cannot determine,Safe,Safe,Safe
+http://vncare.vn,0,0.09919556312149547,Safe,Safe,Safe,Safe
+http://allin.vn,0,0.09767564598438465,Safe,Safe,Safe,Safe
+http://chubinhcamera.vn,0,0.10666930566553728,Cannot determine,Safe,Safe,Safe
+http://vtmoney.vn,0,0.10152204189945296,Cannot determine,Safe,Safe,Safe
+http://cafebizcdn.vn,0,0.10944035551151486,Cannot determine,Safe,Safe,Safe
+http://lhomme.vn,0,0.10773953190220732,Cannot determine,Safe,Safe,Safe
+http://dangkykinhdoanh.gov.vn,0,0.0033601878792438515,Safe,Safe,Safe,Safe
+http://elise.vn,0,0.10734069755921892,Cannot determine,Safe,Safe,Safe
+http://congdong.vn,0,0.08892421567589837,Safe,Safe,Safe,Safe
+http://giayhongthanh.com.vn,0,0.003654757183789496,Safe,Safe,Safe,Safe
+http://edubit.vn,0,0.11695236896659289,Cannot determine,Safe,Safe,Safe
+http://dancuquocgia.gov.vn,0,0.003702628647850805,Safe,Safe,Safe,Safe
+http://tdt.vn,0,0.11647574569463219,Cannot determine,Safe,Safe,Safe
+http://vinamilk.com.vn,0,0.004231423450358253,Safe,Safe,Safe,Safe
+http://mbws.vn,0,0.12181023279526822,Cannot determine,Safe,Safe,Safe
+http://gsi.net.vn,0,0.007154986441916869,Safe,Safe,Safe,Safe
+http://vimawa.gov.vn,0,0.004612642779866145,Safe,Safe,Safe,Safe
+http://kgroup.com.vn,0,0.0054844988556790935,Safe,Safe,Safe,Safe
+http://sunlife.com.vn,0,0.005256001901130818,Safe,Safe,Safe,Safe
+http://parapharmacy.vn,0,0.09440422360253865,Safe,Safe,Safe,Safe
+http://sodepami.vn,0,0.11880941819264391,Cannot determine,Safe,Safe,Safe
+http://bhhk.vn,0,0.10933834166656442,Cannot determine,Safe,Safe,Safe
+http://lona.vn,0,0.10933834166656442,Cannot determine,Safe,Safe,Safe
+http://vasta.com.vn,0,0.005386521682900217,Safe,Safe,Safe,Safe
+http://topi.vn,0,0.12181023279526822,Cannot determine,Safe,Safe,Safe
+http://home.vn,0,0.12181023279526822,Cannot determine,Safe,Safe,Safe
+http://tieuhoctrungphung.edu.vn,0,0.0036964983471085328,Safe,Safe,Safe,Safe
+http://faonline.vn,0,0.1015756689539717,Cannot determine,Safe,Safe,Safe
+http://masandistribution.vn,0,0.10177016408761728,Cannot determine,Safe,Safe,Safe
+http://xn--giadng-lq8b.vn,0,0.28832742726212496,Cannot determine,Cannot determine,Safe,Safe
+http://ketnoitieudung.vn,0,0.09877930328632767,Safe,Safe,Safe,Safe
+http://baodantoc.vn,0,0.10057354194796186,Cannot determine,Safe,Safe,Safe
+http://vietmusic.vn,0,0.1068233018356236,Cannot determine,Safe,Safe,Safe
+http://kkfashion.vn,0,0.1068233018356236,Cannot determine,Safe,Safe,Safe
+http://fonesmart.com.vn,0,0.004462824124720272,Safe,Safe,Safe,Safe
+http://hoanghamobile.vn,0,0.10666930566553728,Cannot determine,Safe,Safe,Safe
+http://laptopk1.vn,0,0.16484247488865594,Cannot determine,Safe,Safe,Safe
+http://ulsa.edu.vn,0,0.006352083874079609,Safe,Safe,Safe,Safe
+http://gumap.vn,0,0.11786204840828833,Cannot determine,Safe,Safe,Safe
+http://tuoitrenews.vn,0,0.10636460070074848,Cannot determine,Safe,Safe,Safe
+http://teko.vn,0,0.12181023279526822,Cannot determine,Safe,Safe,Safe
+http://hsavnu.edu.vn,0,0.004741142128315219,Safe,Safe,Safe,Safe

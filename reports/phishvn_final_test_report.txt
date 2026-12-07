@@ -1,0 +1,45 @@
+PHISHVN FINAL TEST EVALUATION
+
+{
+    "dataset": "PhishVN v3.1.1 Gold+Silver",
+    "evaluation_split": "official_test",
+    "test_samples": 4332,
+    "benign_samples": 3845,
+    "phishing_samples": 487,
+    "model": "Sigmoid-calibrated Logistic Regression",
+    "classification_threshold": 0.8,
+    "safe_threshold": 0.2,
+    "phishing_threshold": 0.8,
+    "accuracy": 0.8919667590027701,
+    "phishing_precision": 0.8064516129032258,
+    "phishing_recall": 0.0513347022587269,
+    "phishing_f1": 0.09652509652509653,
+    "roc_auc": 0.9100704133211216,
+    "pr_auc_average_precision": 0.5831811667510046,
+    "brier_score": 0.06735171159752446,
+    "log_loss": 0.22654196942906737,
+    "confusion_matrix": {
+        "true_negative": 3839,
+        "false_positive": 6,
+        "false_negative": 462,
+        "true_positive": 25
+    },
+    "abstention": {
+        "decided_samples": 3639,
+        "abstained_samples": 693,
+        "coverage": 0.840027700831025,
+        "selective_accuracy": 0.9596042868920033,
+        "phishing_samples_covered": 166
+    },
+    "prediction_time_seconds": 0.028458356857299805
+}
+
+CLASSIFICATION REPORT
+              precision    recall  f1-score   support
+
+      Benign       0.89      1.00      0.94      3845
+    Phishing       0.81      0.05      0.10       487
+
+    accuracy                           0.89      4332
+   macro avg       0.85      0.52      0.52      4332
+weighted avg       0.88      0.89      0.85      4332

@@ -1,0 +1,36 @@
+{
+    "dataset": "PhishVN Gold + Silver",
+    "training_rows": 13080,
+    "validation_rows": 1585,
+    "feature_count": 20,
+    "test_set_used": false,
+    "results": [
+        {
+            "model": "Uncalibrated Logistic Regression",
+            "brier_score": 0.21048300134058104,
+            "log_loss": 0.6257711378843763,
+            "roc_auc": 0.9286515054452276,
+            "pr_auc": 0.19779041250304796,
+            "mean_predicted_probability": 0.38954988576756644,
+            "actual_phishing_rate": 0.015141955835962145
+        },
+        {
+            "model": "Sigmoid Calibration",
+            "brier_score": 0.044536845874772024,
+            "log_loss": 0.19296712682125527,
+            "roc_auc": 0.9326286568439035,
+            "pr_auc": 0.21408321347291256,
+            "mean_predicted_probability": 0.15478616172690585,
+            "actual_phishing_rate": 0.015141955835962145
+        },
+        {
+            "model": "Isotonic Calibration",
+            "brier_score": 0.04544784365447321,
+            "log_loss": 0.18873987642350595,
+            "roc_auc": 0.9321081571642109,
+            "pr_auc": 0.2230788246937506,
+            "mean_predicted_probability": 0.15418829976025275,
+            "actual_phishing_rate": 0.015141955835962145
+        }
+    ]
+}

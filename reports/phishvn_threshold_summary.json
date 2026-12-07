@@ -1,0 +1,13 @@
+{
+    "validation_rows": 1585,
+    "positive_phishing_examples": 24,
+    "best_f1_threshold": 0.9258078605239821,
+    "best_f1": 0.2777777777777778,
+    "best_f1_precision": 0.20833333333333334,
+    "best_f1_recall": 0.4166666666666667,
+    "best_f1_false_positive_rate": 0.024343369634849454,
+    "high_recall_threshold": 0.7063189520958747,
+    "high_recall_precision": 0.13333333333333333,
+    "high_recall_recall": 0.9166666666666666,
+    "high_recall_false_positive_rate": 0.09160794362588084
+}

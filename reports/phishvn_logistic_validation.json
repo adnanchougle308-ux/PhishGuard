@@ -1,0 +1,22 @@
+{
+    "model": "PhishVN Engineered Feature Logistic Regression",
+    "dataset": "PhishVN v3.1.1 Gold + Silver",
+    "evaluation_split": "validation",
+    "training_rows": 13080,
+    "validation_rows": 1585,
+    "feature_count": 20,
+    "accuracy": 0.6138801261829653,
+    "phishing_precision": 0.03627760252365931,
+    "phishing_recall": 0.9583333333333334,
+    "phishing_f1": 0.06990881458966565,
+    "roc_auc": 0.9286515054452276,
+    "pr_auc": 0.19779041250304796,
+    "false_positive_rate": 0.39141575912876364,
+    "true_negatives": 950,
+    "false_positives": 611,
+    "false_negatives": 1,
+    "true_positives": 23,
+    "training_seconds": 0.1630411148071289,
+    "validation_phishing_count": 24,
+    "note": "Validation contains only 24 phishing samples; metrics are preliminary."
+}

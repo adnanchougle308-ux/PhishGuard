@@ -1,0 +1,28 @@
+
+# Next.js
+frontend/.next/
+frontend/node_modules/
+frontend/out/
+frontend/build/
+
+# Python
+backend/.venv/
+backend/__pycache__/
+backend/*.pyc
+/.venv/
+/var/
+/.pytest_cache/
+
+# Environment secrets
+.env
+.env.*
+!.env.example
+
+# Local data and model artifacts
+backend/data/
+backend/models/
+
+# OS and editor
+.DS_Store
+Thumbs.db
+.vscode/

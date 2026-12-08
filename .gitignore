@@ -9,6 +9,9 @@ frontend/build/
 backend/.venv/
 backend/__pycache__/
 backend/*.pyc
+/.venv/
+/var/
+/.pytest_cache/
 
 # Environment secrets
 .env

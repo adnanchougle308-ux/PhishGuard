@@ -33,8 +33,18 @@ URL_SHORTENERS = {
     "rebrand.ly",
 }
 
+BRAND_DOMAINS = {
+    "sbi": ("sbi.co.in", "onlinesbi.sbi"),
+    "hdfc": ("hdfcbank.com",),
+    "icici": ("icicibank.com",),
+    "axis": ("axisbank.com",),
+    "paytm": ("paytm.com",),
+    "uidai": ("uidai.gov.in",),
+    "npci": ("npci.org.in",),
+}
 
-def analyze_url(raw_url: str) -> dict:
+
+def _analyze_url_rules(raw_url: str) -> dict:
     """
     Analyze URL structure without visiting the destination.
 
@@ -202,3 +212,64 @@ def analyze_url(raw_url: str) -> dict:
         "unverified": unverified,
         "nextSteps": next_steps,
     }
+
+
+def analyze_url(raw_url: str) -> dict:
+    """Return a structured, conservative assessment without making network requests."""
+    url = (raw_url or "").strip()
+    result = _analyze_url_rules(url)
+    candidate = url
+    if candidate and not re.match(r"^[a-zA-Z][a-zA-Z0-9+.-]*://", candidate):
+        candidate = "https://" + candidate
+    try:
+        parsed = urlsplit(candidate)
+        hostname = (parsed.hostname or "").lower().rstrip(".") or None
+    except ValueError:
+        parsed, hostname = None, None
+    indicators = [{"kind": "url_structure", "value": reason} for reason in result["reasons"] if result["verdict"] == "Suspicious"]
+    if hostname:
+        try:
+            ip = ipaddress.ip_address(hostname)
+        except ValueError:
+            if hostname in {"localhost", "metadata.google.internal"} or hostname.endswith((".localhost", ".local", ".internal")):
+                message = "URL points to a local or internal host."
+                indicators.append({"kind": "non_public_destination", "value": message})
+                result["reasons"].append(message)
+                result["verdict"] = "Suspicious"
+        else:
+            if not ip.is_global:
+                message = "URL points to a non-public IP address."
+                indicators.append({"kind": "non_public_destination", "value": message})
+                result["reasons"].append(message)
+                result["verdict"] = "Suspicious"
+        for brand, official_hosts in BRAND_DOMAINS.items():
+            if brand in hostname and not any(hostname == official or hostname.endswith("." + official) for official in official_hosts):
+                message = f"The hostname contains the {brand.upper()} brand name outside its listed official domains."
+                indicators.append({"kind": "brand_lookalike", "value": message})
+                result["reasons"].append(message)
+                result["verdict"] = "Suspicious"
+    structured = {
+        "verdict": result["verdict"],
+        "evidence": {
+            "hostname": hostname,
+            "scheme": parsed.scheme.lower() if parsed else None,
+            "indicators": indicators,
+            "checks": ["url_syntax", "scheme", "embedded_credentials", "ip_literal", "punycode", "hostname_shape", "suspicious_terms", "known_shortener"],
+        },
+        "explanation": result["reasons"],
+        "reliability": {
+            "abstained": result["verdict"] == "Cannot determine",
+            "confidence": None,
+            "model_available": False,
+            "model_message": "ML model inference is currently unavailable",
+            "url_fetched": False,
+            "redirects_checked": False,
+            "live_reputation_checked": False,
+            "limitations": result["unverified"],
+        },
+        "next_steps": result["nextSteps"],
+    }
+    # Keep verdict labels consistent with the persisted API contract.
+    if structured["verdict"] == "Cannot determine":
+        structured["verdict"] = "Cannot Determine"
+    return structured

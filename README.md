@@ -24,6 +24,12 @@ PhishGuard India is an authenticated phishing research application. It accepts U
 
 Copy `.env.example` to `.env` and set `DATABASE_URL`, `CLERK_ISSUER`, and `CLERK_JWKS_URL`. Add Clerk user IDs to the server-side role lists only when those privileges are intended. Do not put Clerk secrets, PostgreSQL passwords, or private keys in source control.
 
+### Neon PostgreSQL
+
+In the Neon Console, open **Connect**, select the branch, database, and role, then copy the connection string. Use the **pooled** connection string (hostname includes `-pooler`) for `DATABASE_URL` in the running API. Keep `sslmode=require`; SQLAlchemy accepts Neon's standard `postgresql://` URL and selects the installed psycopg 3 driver automatically. For schema migrations, set `MIGRATION_DATABASE_URL` to the **direct** connection string (without `-pooler`) and run `alembic upgrade head`. If `MIGRATION_DATABASE_URL` is unset, Alembic uses `DATABASE_URL`.
+
+Treat both URLs as secrets because they contain database credentials. Store them in the API host's secret manager or local `.env`, never in frontend variables or source control. See Neon's [connection guide](https://neon.tech/docs/get-started/connect-neon) and [pooling guide](https://neon.tech/docs/connect/connection-pooling).
+
 Copy `frontend/.env.example` to `frontend/.env.local` and set `NEXT_PUBLIC_CLERK_PUBLISHABLE_KEY` and `NEXT_PUBLIC_API_BASE_URL`. Configure `CORS_ORIGINS` on the API to the exact frontend origin.
 
 `STORAGE_DIR` must point to a private directory outside `frontend/public`. The default `./var/private-uploads` is ignored by Git. Keep production secrets in the deployment environment, not in either example file.
@@ -73,7 +79,7 @@ Responses separate `rule_based_findings`, `ml_prediction`, and `combined_result`
 
 ## Database
 
-SQLAlchemy models cover users, analysis submissions/results, uploaded-file metadata, feedback/reports, campaigns, and audit events. Alembic owns schema changes. Run `alembic upgrade head` after setting `DATABASE_URL`.
+SQLAlchemy models cover users, analysis submissions/results, uploaded-file metadata, feedback/reports, campaigns, and audit events. Alembic owns schema changes. Run `alembic upgrade head` after setting `MIGRATION_DATABASE_URL` (recommended direct Neon URL) or `DATABASE_URL`.
 
 ## Tests and checks
 
